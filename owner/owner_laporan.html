@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Laporan Keuangan - FS Hampers</title>
+
+    <style type="text/css">
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f6f1e9;
+            color: #261d18;
+            line-height: 1.5;
+        }
+
+        .layout-utama {
+            display: grid;
+            grid-template-columns: 230px 1fr;
+        }
+
+        .sidebar {
+            background-color: #1c1613;
+            color: #d6cfc9;
+            padding: 24px 16px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .logo-sidebar {
+            display: flex;
+            align-items: center;
+            text-decoration: none;
+            color: #ffffff;
+            font-family: Georgia, serif;
+            font-size: 16px;
+            padding: 0 8px;
+            margin-bottom: 32px;
+        }
+
+        .ikon-logo {
+            display: inline-block;
+            width: 26px;
+            height: 26px;
+            line-height: 26px;
+            text-align: center;
+            background-color: #cf9687;
+            color: #ffffff;
+            border-radius: 50%;
+            font-family: Arial, sans-serif;
+            font-size: 10px;
+            margin-right: 10px;
+        }
+
+        .menu-sidebar ul {
+            list-style: none;
+        }
+
+        .menu-sidebar ul li {
+            margin-bottom: 6px;
+        }
+
+        .menu-sidebar ul li a {
+            display: block;
+            text-decoration: none;
+            color: #9e948e;
+            font-size: 12px;
+            padding: 10px 14px;
+            border-radius: 8px;
+            transition: 0.3s;
+        }
+
+        .menu-sidebar ul li a:hover {
+            color: #ffffff;
+            background-color: #2c231e;
+        }
+
+        .menu-sidebar ul li a.aktif {
+            background-color: #2c231e;
+            color: #ffffff;
+        }
+
+        .ikon-menu {
+            display: inline-block;
+            width: 18px;
+            margin-right: 6px;
+        }
+
+        .profil-sidebar {
+            display: flex;
+            align-items: center;
+            padding: 12px 8px 0 8px;
+            margin-top: 40px;
+        }
+
+        .foto-owner {
+            width: 32px;
+            height: 32px;
+            background-color: #ffffff;
+            border-radius: 50%;
+            margin-right: 10px;
+        }
+
+        .nama-owner {
+            font-size: 12px;
+            color: #ffffff;
+        }
+
+        .link-keluar {
+            font-size: 11px;
+            color: #9e948e;
+            text-decoration: none;
+        }
+
+        .link-keluar:hover {
+            color: #ffffff;
+        }
+
+        .konten-utama {
+            padding: 32px 38px 45px 38px;
+        }
+
+        .header-halaman {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            margin-bottom: 22px;
+        }
+
+        .judul-halaman {
+            font-family: Georgia, serif;
+            font-size: 26px;
+            color: #261d18;
+            margin-bottom: 4px;
+        }
+
+        .subjudul-halaman {
+            font-size: 12px;
+            color: #7a7069;
+        }
+
+        .badge-bulan {
+            background-color: #ffffff;
+            border: 1px solid #e6dfd5;
+            border-radius: 8px;
+            padding: 8px 16px;
+            font-size: 11px;
+            color: #261d18;
+        }
+
+        .kartu {
+            background-color: #ffffff;
+            border: 1px solid #ebe4da;
+            border-radius: 12px;
+            padding: 20px;
+            margin-bottom: 20px;
+        }
+
+        .grid-kpi-3 {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 16px;
+            margin-bottom: 20px;
+        }
+
+        .grid-kpi-3 .kartu {
+            margin-bottom: 0;
+        }
+
+        .label-kpi {
+            font-size: 11px;
+            color: #7a7069;
+            margin-bottom: 8px;
+        }
+
+        .angka-kpi {
+            font-family: Georgia, serif;
+            font-size: 22px;
+            color: #261d18;
+            margin-bottom: 8px;
+        }
+
+        .ket-hijau {
+            font-size: 10.5px;
+            color: #2e7d4f;
+        }
+
+        .ket-abu {
+            font-size: 10.5px;
+            color: #7a7069;
+        }
+
+        .grid-tengah {
+            display: grid;
+            grid-template-columns: 1.65fr 1fr;
+            gap: 18px;
+            margin-bottom: 20px;
+        }
+
+        .grid-tengah .kartu {
+            margin-bottom: 0;
+        }
+
+        .judul-kartu {
+            font-family: Georgia, serif;
+            font-size: 16px;
+            color: #261d18;
+            margin-bottom: 4px;
+        }
+
+        .subjudul-kartu {
+            font-size: 11px;
+            color: #7a7069;
+            margin-bottom: 18px;
+        }
+
+        .wadah-grafik {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 16px;
+            align-items: flex-end;
+            text-align: center;
+            padding-top: 6px;
+        }
+
+        .label-atas-batang {
+            font-size: 10.5px;
+            color: #7a7069;
+            margin-bottom: 8px;
+        }
+
+        .batang-grafik {
+            background-color: #d3a293;
+            border-radius: 4px 4px 0 0;
+            width: 100%;
+        }
+
+        .batang-1 { height: 82px; }
+        .batang-2 { height: 106px; }
+        .batang-3 { height: 120px; }
+        .batang-4 { height: 140px; background-color: #b57f6e; }
+
+        .label-bawah-batang {
+            font-size: 10.5px;
+            color: #7a7069;
+            margin-top: 8px;
+        }
+
+        .baris-komposisi {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 12px;
+            padding: 8px 0;
+        }
+
+        .catatan-kartu {
+            font-size: 10.5px;
+            color: #7a7069;
+            margin-top: 12px;
+            line-height: 1.5;
+        }
+
+        .tabel-keuangan {
+            width: 100%;
+            text-align: left;
+            font-size: 11.5px;
+            margin-top: 12px;
+        }
+
+        .tabel-keuangan th {
+            background-color: #f7f3ed;
+            color: #7a7069;
+            padding: 11px 12px;
+        }
+
+        .tabel-keuangan td {
+            padding: 13px 12px;
+            border-bottom: 1px solid #f0eae1;
+            color: #261d18;
+        }
+
+        .teks-laba {
+            color: #2e7d4f;
+        }
+
+        .baris-total-laporan td {
+            background-color: #f9f2ec;
+        }
+
+        .catatan-bawah-halaman {
+            font-size: 10.5px;
+            color: #7a7069;
+        }
+
+        @media only screen and (max-width: 768px) {
+            .layout-utama {
+                grid-template-columns: 1fr;
+            }
+
+            .konten-utama {
+                padding: 20px;
+            }
+
+            .header-halaman {
+                flex-direction: column;
+                gap: 10px;
+            }
+
+            .grid-kpi-3,
+            .grid-tengah {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="layout-utama">
+        <div class="sidebar">
+            <div>
+                <a href="owner_dashboard.html" class="logo-sidebar">
+                    <span class="ikon-logo">FS</span>
+                    <b>FS Hampers</b>
+                </a>
+
+                <div class="menu-sidebar">
+                    <ul>
+                        <li><a href="owner_dashboard.html"><span class="ikon-menu">&#9201;</span> Dashboard Owner</a></li>
+                        <li><a href="owner_produk.html"><span class="ikon-menu">&#128230;</span> Produk &amp; Stok</a></li>
+                        <li><a href="owner_pesanan.html"><span class="ikon-menu">&#128717;</span> Ringkasan Pesanan</a></li>
+                        <li><a href="owner_admin.html"><span class="ikon-menu">&#128100;</span> Kelola Admin</a></li>
+                        <li><a href="owner_laporan.html" class="aktif"><span class="ikon-menu">&#128202;</span> Laporan Keuangan</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="profil-sidebar">
+                <div class="foto-owner"></div>
+                <div>
+                    <p class="nama-owner"><b>owner</b></p>
+                    <a href="index.html" class="link-keluar">Keluar</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="konten-utama">
+            <div class="header-halaman">
+                <div>
+                    <h1 class="judul-halaman">Laporan Keuangan</h1>
+                    <p class="subjudul-halaman">Ringkasan pendapatan, biaya, dan estimasi laba bisnis.</p>
+                </div>
+                <div class="badge-bulan"><b>November 2026</b></div>
+            </div>
+
+            <div class="grid-kpi-3">
+                <div class="kartu">
+                    <p class="label-kpi">Total Pendapatan</p>
+                    <p class="angka-kpi">Rp 174.120.000</p>
+                    <p class="ket-hijau">+15,4% dari bulan lalu</p>
+                </div>
+
+                <div class="kartu">
+                    <p class="label-kpi">Estimasi Total Biaya</p>
+                    <p class="angka-kpi">Rp 121.884.000</p>
+                    <p class="ket-abu">70% dari pendapatan</p>
+                </div>
+
+                <div class="kartu">
+                    <p class="label-kpi">Estimasi Laba Bersih</p>
+                    <p class="angka-kpi">Rp 52.236.000</p>
+                    <p class="ket-hijau">Margin bersih 30%</p>
+                </div>
+            </div>
+
+            <div class="grid-tengah">
+                <div class="kartu">
+                    <h2 class="judul-kartu">Pendapatan per Minggu</h2>
+                    <p class="subjudul-kartu">Periode 1–30 November 2026</p>
+
+                    <div class="wadah-grafik">
+                        <div>
+                            <p class="label-atas-batang">Rp 32,10 jt</p>
+                            <div class="batang-grafik batang-1"></div>
+                            <p class="label-bawah-batang">Minggu 1</p>
+                        </div>
+
+                        <div>
+                            <p class="label-atas-batang">Rp 41,20 jt</p>
+                            <div class="batang-grafik batang-2"></div>
+                            <p class="label-bawah-batang">Minggu 2</p>
+                        </div>
+
+                        <div>
+                            <p class="label-atas-batang">Rp 46,70 jt</p>
+                            <div class="batang-grafik batang-3"></div>
+                            <p class="label-bawah-batang">Minggu 3</p>
+                        </div>
+
+                        <div>
+                            <p class="label-atas-batang">Rp 54,12 jt</p>
+                            <div class="batang-grafik batang-4"></div>
+                            <p class="label-bawah-batang">Minggu 4</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="kartu">
+                    <h2 class="judul-kartu" style="margin-bottom: 14px;">Komposisi Estimasi</h2>
+
+                    <div class="baris-komposisi">
+                        <span class="ket-abu">Biaya produk &middot; 60%</span>
+                        <span><b>Rp 104.472.000</b></span>
+                    </div>
+
+                    <div class="baris-komposisi">
+                        <span class="ket-abu">Operasional &middot; 10%</span>
+                        <span><b>Rp 17.412.000</b></span>
+                    </div>
+
+                    <div class="baris-komposisi">
+                        <span class="ket-abu">Laba bersih &middot; 30%</span>
+                        <span><b>Rp 52.236.000</b></span>
+                    </div>
+
+                    <p class="catatan-kartu">
+                        Biaya dan laba merupakan estimasi dari pendapatan, bukan pencatatan biaya aktual.
+                    </p>
+                </div>
+            </div>
+
+            <div class="kartu">
+                <h2 class="judul-kartu">Rincian Keuangan Mingguan</h2>
+
+                <table class="tabel-keuangan" cellspacing="0">
+                    <tr>
+                        <th>Periode</th>
+                        <th>Pendapatan</th>
+                        <th>Estimasi Biaya &middot; 70%</th>
+                        <th>Estimasi Laba &middot; 30%</th>
+                    </tr>
+                    <tr>
+                        <td>Minggu 1</td>
+                        <td>Rp 32.100.000</td>
+                        <td>Rp 22.470.000</td>
+                        <td><span class="teks-laba">Rp 9.630.000</span></td>
+                    </tr>
+                    <tr>
+                        <td>Minggu 2</td>
+                        <td>Rp 41.200.000</td>
+                        <td>Rp 28.840.000</td>
+                        <td><span class="teks-laba">Rp 12.360.000</span></td>
+                    </tr>
+                    <tr>
+                        <td>Minggu 3</td>
+                        <td>Rp 46.700.000</td>
+                        <td>Rp 32.690.000</td>
+                        <td><span class="teks-laba">Rp 14.010.000</span></td>
+                    </tr>
+                    <tr>
+                        <td>Minggu 4</td>
+                        <td>Rp 54.120.000</td>
+                        <td>Rp 37.884.000</td>
+                        <td><span class="teks-laba">Rp 16.236.000</span></td>
+                    </tr>
+                    <tr class="baris-total-laporan">
+                        <td><b>Total November</b></td>
+                        <td><b>Rp 174.120.000</b></td>
+                        <td><b>Rp 121.884.000</b></td>
+                        <td><b class="teks-laba">Rp 52.236.000</b></td>
+                    </tr>
+                </table>
+            </div>
+
+            <p class="catatan-bawah-halaman">
+                Asumsi: biaya produk 60%, operasional 10%, dan margin bersih 30%. Angka estimasi bukan laporan akuntansi final.
+            </p>
+        </div>
+    </div>
+
+</body>
+</html>
