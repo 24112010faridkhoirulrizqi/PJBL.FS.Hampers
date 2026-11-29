@@ -1,0 +1,312 @@
+* {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f6f1e9;
+            color: #261d18;
+            line-height: 1.5;
+        }
+
+        .layout-utama {
+            display: grid;
+            grid-template-columns: 230px 1fr;
+        }
+
+        .sidebar {
+            background-color: #1c1613;
+            color: #d6cfc9;
+            padding: 24px 16px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .logo-sidebar {
+            display: flex;
+            align-items: center;
+            text-decoration: none;
+            color: #ffffff;
+            font-family: Georgia, serif;
+            font-size: 16px;
+            padding: 0 8px;
+            margin-bottom: 32px;
+        }
+
+        .ikon-logo {
+            display: inline-block;
+            width: 26px;
+            height: 26px;
+            line-height: 26px;
+            text-align: center;
+            background-color: #cf9687;
+            color: #ffffff;
+            border-radius: 50%;
+            font-family: Arial, sans-serif;
+            font-size: 10px;
+            margin-right: 10px;
+        }
+
+        .menu-sidebar ul {
+            list-style: none;
+        }
+
+        .menu-sidebar ul li {
+            margin-bottom: 6px;
+        }
+
+        .menu-sidebar ul li a {
+            display: block;
+            text-decoration: none;
+            color: #9e948e;
+            font-size: 12px;
+            padding: 10px 14px;
+            border-radius: 8px;
+            transition: 0.3s;
+        }
+
+        .menu-sidebar ul li a:hover {
+            color: #ffffff;
+            background-color: #2c231e;
+        }
+
+        .menu-sidebar ul li a.aktif {
+            background-color: #2c231e;
+            color: #ffffff;
+        }
+
+        .ikon-menu {
+            display: inline-block;
+            width: 18px;
+            margin-right: 6px;
+        }
+
+        .profil-sidebar {
+            display: flex;
+            align-items: center;
+            padding: 12px 8px 0 8px;
+            margin-top: 40px;
+        }
+
+        .foto-owner {
+            width: 32px;
+            height: 32px;
+            background-color: #ffffff;
+            border-radius: 50%;
+            margin-right: 10px;
+        }
+
+        .nama-owner {
+            font-size: 12px;
+            color: #ffffff;
+        }
+
+        .link-keluar {
+            font-size: 11px;
+            color: #9e948e;
+            text-decoration: none;
+        }
+
+        .link-keluar:hover {
+            color: #ffffff;
+        }
+
+        .konten-utama {
+            padding: 32px 38px 45px 38px;
+        }
+
+        .header-halaman {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            margin-bottom: 22px;
+        }
+
+        .judul-halaman {
+            font-family: Georgia, serif;
+            font-size: 26px;
+            color: #261d18;
+            margin-bottom: 4px;
+        }
+
+        .subjudul-halaman {
+            font-size: 12px;
+            color: #7a7069;
+        }
+
+        .badge-bulan {
+            background-color: #ffffff;
+            border: 1px solid #e6dfd5;
+            border-radius: 8px;
+            padding: 8px 16px;
+            font-size: 11px;
+            color: #261d18;
+        }
+
+        .kartu {
+            background-color: #ffffff;
+            border: 1px solid #ebe4da;
+            border-radius: 12px;
+            padding: 20px;
+            margin-bottom: 20px;
+        }
+
+        .grid-kpi-3 {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 16px;
+            margin-bottom: 20px;
+        }
+
+        .grid-kpi-3 .kartu {
+            margin-bottom: 0;
+        }
+
+        .label-kpi {
+            font-size: 11px;
+            color: #7a7069;
+            margin-bottom: 8px;
+        }
+
+        .angka-kpi {
+            font-family: Georgia, serif;
+            font-size: 22px;
+            color: #261d18;
+            margin-bottom: 8px;
+        }
+
+        .ket-hijau {
+            font-size: 10.5px;
+            color: #2e7d4f;
+        }
+
+        .ket-abu {
+            font-size: 10.5px;
+            color: #7a7069;
+        }
+
+        .grid-tengah {
+            display: grid;
+            grid-template-columns: 1.65fr 1fr;
+            gap: 18px;
+            margin-bottom: 20px;
+        }
+
+        .grid-tengah .kartu {
+            margin-bottom: 0;
+        }
+
+        .judul-kartu {
+            font-family: Georgia, serif;
+            font-size: 16px;
+            color: #261d18;
+            margin-bottom: 4px;
+        }
+
+        .subjudul-kartu {
+            font-size: 11px;
+            color: #7a7069;
+            margin-bottom: 18px;
+        }
+
+        .wadah-grafik {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 16px;
+            align-items: flex-end;
+            text-align: center;
+            padding-top: 6px;
+        }
+
+        .label-atas-batang {
+            font-size: 10.5px;
+            color: #7a7069;
+            margin-bottom: 8px;
+        }
+
+        .batang-grafik {
+            background-color: #d3a293;
+            border-radius: 4px 4px 0 0;
+            width: 100%;
+        }
+
+        .batang-1 { height: 82px; }
+        .batang-2 { height: 106px; }
+        .batang-3 { height: 120px; }
+        .batang-4 { height: 140px; background-color: #b57f6e; }
+
+        .label-bawah-batang {
+            font-size: 10.5px;
+            color: #7a7069;
+            margin-top: 8px;
+        }
+
+        .baris-komposisi {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 12px;
+            padding: 8px 0;
+        }
+
+        .catatan-kartu {
+            font-size: 10.5px;
+            color: #7a7069;
+            margin-top: 12px;
+            line-height: 1.5;
+        }
+
+        .tabel-keuangan {
+            width: 100%;
+            text-align: left;
+            font-size: 11.5px;
+            margin-top: 12px;
+        }
+
+        .tabel-keuangan th {
+            background-color: #f7f3ed;
+            color: #7a7069;
+            padding: 11px 12px;
+        }
+
+        .tabel-keuangan td {
+            padding: 13px 12px;
+            border-bottom: 1px solid #f0eae1;
+            color: #261d18;
+        }
+
+        .teks-laba {
+            color: #2e7d4f;
+        }
+
+        .baris-total-laporan td {
+            background-color: #f9f2ec;
+        }
+
+        .catatan-bawah-halaman {
+            font-size: 10.5px;
+            color: #7a7069;
+        }
+
+        @media only screen and (max-width: 768px) {
+            .layout-utama {
+                grid-template-columns: 1fr;
+            }
+
+            .konten-utama {
+                padding: 20px;
+            }
+
+            .header-halaman {
+                flex-direction: column;
+                gap: 10px;
+            }
+
+            .grid-kpi-3,
+            .grid-tengah {
+                grid-template-columns: 1fr;
+            }
+        }

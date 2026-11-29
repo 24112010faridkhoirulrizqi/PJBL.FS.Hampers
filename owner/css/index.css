@@ -1,0 +1,401 @@
+* {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f6f1e9;
+            color: #261d18;
+            line-height: 1.6;
+        }
+
+        .layout-utama {
+            display: grid;
+            grid-template-columns: 230px 1fr;
+            min-height: 100vh;
+        }
+
+        .sidebar {
+            background-color: #1c1613;
+            color: #d6cfc9;
+            padding: 24px 16px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .logo-sidebar {
+            display: flex;
+            align-items: center;
+            text-decoration: none;
+            color: #ffffff;
+            font-family: Georgia, serif;
+            font-size: 16px;
+            padding: 0 8px;
+            margin-bottom: 32px;
+        }
+
+        .ikon-logo {
+            display: inline-block;
+            width: 30px;
+            height: 30px;
+            line-height: 30px;
+            text-align: center;
+            background-color: #cf9687;
+            color: #ffffff;
+            border-radius: 50%;
+            font-family: Arial, sans-serif;
+            font-size: 11px;
+            margin-right: 10px;
+            flex-shrink: 0;
+        }
+
+        .sub-brand {
+            display: block;
+            font-family: Arial, sans-serif;
+            font-size: 10.5px;
+            color: #9e948e;
+            margin-top: 2px;
+        }
+
+        .wadah-utama {
+            max-width: 1140px;
+            margin: 0 auto;
+            padding: 40px 24px 60px 24px;
+        }
+
+        .grid-beranda {
+            display: grid;
+            grid-template-columns: 1.15fr 1fr;
+            gap: 28px;
+            align-items: flex-start;
+        }
+
+        .badge-portal {
+            display: inline-block;
+            background-color: #f9ebe7;
+            color: #9e5a49;
+            font-size: 11px;
+            padding: 5px 12px;
+            border-radius: 12px;
+            margin-bottom: 14px;
+        }
+
+        .judul-beranda {
+            font-family: Georgia, serif;
+            font-size: 32px;
+            color: #261d18;
+            line-height: 1.25;
+            margin-bottom: 14px;
+        }
+
+        .deskripsi-beranda {
+            font-size: 13px;
+            color: #5c534d;
+            margin-bottom: 24px;
+        }
+
+        .grid-peran {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 14px;
+            margin-bottom: 22px;
+        }
+
+        .kartu-peran {
+            background-color: #ffffff;
+            border: 1px solid #ebe4da;
+            border-radius: 12px;
+            padding: 18px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .kartu-peran:hover {
+            border-color: #cf9687;
+            transform: translateY(-5px);
+        }
+
+        .kartu-peran.terpilih {
+            border: 2px solid #261d18;
+            background-color: #fcfaf7;
+        }
+
+        .ikon-peran-karyawan {
+            display: inline-block;
+            width: 32px;
+            height: 32px;
+            line-height: 32px;
+            text-align: center;
+            background-color: #f6efe4;
+            color: #b88c56;
+            border-radius: 8px;
+            font-size: 14px;
+            margin-bottom: 10px;
+        }
+
+        .ikon-peran-owner {
+            display: inline-block;
+            width: 32px;
+            height: 32px;
+            line-height: 32px;
+            text-align: center;
+            background-color: #f9ebe7;
+            color: #cf9687;
+            border-radius: 8px;
+            font-size: 14px;
+            margin-bottom: 10px;
+        }
+
+        .judul-kartu-peran {
+            font-family: Georgia, serif;
+            font-size: 15px;
+            color: #261d18;
+            margin-bottom: 6px;
+        }
+
+        .ket-kartu-peran {
+            font-size: 11.5px;
+            color: #7a7069;
+            margin-bottom: 10px;
+        }
+
+        .link-pilih-peran {
+            font-size: 11px;
+            color: #cf9687;
+        }
+
+        .kartu-qr-login {
+            background-color: #ffffff;
+            border: 1px solid #ebe4da;
+            border-radius: 12px;
+            padding: 18px;
+        }
+
+        .header-qr {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 12px;
+            gap: 10px;
+        }
+
+        .judul-qr {
+            font-family: Georgia, serif;
+            font-size: 15px;
+            color: #261d18;
+        }
+
+        .sub-qr {
+            font-size: 11px;
+            color: #7a7069;
+        }
+
+        .tombol-kamera {
+            background-color: #261d18;
+            color: #ffffff;
+            border: none;
+            border-radius: 8px;
+            padding: 7px 14px;
+            font-size: 11px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .tombol-kamera:hover {
+            background-color: #42342c;
+        }
+
+        .area-kamera {
+            background-color: #a3a3a3;
+            border-radius: 10px;
+            padding: 14px;
+            text-align: center;
+        }
+
+        #videoKameraLogin {
+            width: 100%;
+            max-width: 100%;
+            height: 220px;
+            border-radius: 8px;
+            background-color: #1c1613;
+            display: none;
+        }
+
+        #kanvasPemindai {
+            display: none;
+        }
+
+        .info-standby-qr {
+            background-color: #ffffff;
+            border-radius: 8px;
+            padding: 16px;
+            font-size: 11.5px;
+            color: #5c534d;
+        }
+
+        .status-qr-teks {
+            font-size: 11.5px;
+            color: #2e7d4f;
+            margin-top: 8px;
+        }
+
+        .kartu-login {
+            background-color: #ffffff;
+            border: 1px solid #ebe4da;
+            border-radius: 12px;
+            padding: 26px;
+            box-shadow: 0 5px 10px rgba(0, 0, 0, 0.05);
+        }
+
+        .grup-tab-login {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 8px;
+            background-color: #f6f1e9;
+            padding: 5px;
+            border-radius: 10px;
+            margin-bottom: 20px;
+        }
+
+        .tab-login {
+            background-color: transparent;
+            border: none;
+            border-radius: 8px;
+            padding: 9px 12px;
+            font-size: 12px;
+            color: #7a7069;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .tab-login.aktif {
+            background-color: #261d18;
+            color: #ffffff;
+        }
+
+        .judul-form-login {
+            font-family: Georgia, serif;
+            font-size: 20px;
+            color: #261d18;
+            margin-bottom: 4px;
+        }
+
+        .subjudul-form-login {
+            font-size: 11.5px;
+            color: #7a7069;
+            margin-bottom: 18px;
+        }
+
+        .grup-input {
+            margin-bottom: 14px;
+        }
+
+        .label-form {
+            display: block;
+            font-size: 11.5px;
+            color: #261d18;
+            margin-bottom: 6px;
+        }
+
+        .pilihan-radio {
+            font-size: 12px;
+            color: #261d18;
+            margin-right: 16px;
+        }
+
+        .kolom-input {
+            width: 100%;
+            padding: 10px 12px;
+            border: 1px solid #e2dbd1;
+            border-radius: 8px;
+            font-family: Arial, sans-serif;
+            font-size: 12px;
+            color: #261d18;
+            background-color: #ffffff;
+        }
+
+        .baris-ingat {
+            display: flex;
+            align-items: center;
+            font-size: 11.5px;
+            color: #5c534d;
+            margin-bottom: 18px;
+        }
+
+        .grup-tombol-form {
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            gap: 10px;
+        }
+
+        .tombol-masuk {
+            background-color: #261d18;
+            color: #ffffff;
+            border: none;
+            border-radius: 8px;
+            padding: 11px 16px;
+            font-size: 12px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .tombol-masuk:hover {
+            background-color: #42342c;
+        }
+
+        .tombol-reset {
+            background-color: #ffffff;
+            color: #7a7069;
+            border: 1px solid #e2dbd1;
+            border-radius: 8px;
+            padding: 11px 12px;
+            font-size: 12px;
+            cursor: pointer;
+        }
+
+        .kotak-pesan-login {
+            background-color: #f9ebe7;
+            color: #9e5a49;
+            font-size: 11.5px;
+            padding: 10px 12px;
+            border-radius: 8px;
+            margin-top: 14px;
+            display: none;
+        }
+
+        .kotak-pesan-sukses {
+            background-color: #e8f5ed;
+            color: #2e7d4f;
+            font-size: 11.5px;
+            padding: 10px 12px;
+            border-radius: 8px;
+            margin-top: 14px;
+            display: none;
+        }
+
+        .info-akun-demo {
+            background-color: #f6f1e9;
+            border-radius: 8px;
+            padding: 12px;
+            margin-top: 18px;
+            font-size: 11px;
+            color: #5c534d;
+        }
+
+        @media only screen and (max-width: 768px) {
+            .layout-utama {
+                grid-template-columns: 1fr;
+            }
+
+            .grid-beranda,
+            .grid-peran {
+                grid-template-columns: 1fr;
+            }
+
+            .judul-beranda {
+                font-size: 24px;
+            }
+        }

@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Beranda Login Owner &amp; Karyawan - FS Hampers</title>
+    <link rel="stylesheet" href="css/index.css">
+</head>
+<body>
+
+    <div class="layout-utama">
+        <div class="sidebar">
+            <div>
+                <a href="index.html" class="logo-sidebar">
+                    <span class="ikon-logo">FS</span>
+                    <div>
+                        <b>FS Hampers</b>
+                        <span class="sub-brand">Portal Manajemen Toko</span>
+                    </div>
+                </a>
+            </div>
+        </div>
+
+        <div class="wadah-utama" id="beranda">
+            <div class="grid-beranda">
+
+                <div>
+                    <span class="badge-portal"><b>SISTEM INFORMASI FS HAMPERS</b></span>
+                    <h1 class="judul-beranda">Beranda Login Owner &amp; Karyawan Toko</h1>
+                    <p class="deskripsi-beranda">
+                        Silakan pilih peran akses Anda untuk mengelola pesanan pelanggan, memperbarui stok produk hampers, memindai kode QR paket, serta memantau laporan penjualan toko.
+                    </p>
+
+                    <div class="grid-peran">
+                        <div id="kartuKaryawan" class="kartu-peran terpilih" onclick="pilihPeran('karyawan')">
+                            <div class="ikon-peran-karyawan">&#128230;</div>
+                            <h3 class="judul-kartu-peran">Karyawan Operasional</h3>
+                            <p class="ket-kartu-peran">
+                                Mengelola produk &amp; stok, konfirmasi pesanan masuk, dan pemindaian QR invoice.
+                            </p>
+                            <span class="link-pilih-peran"><b>Pilih Login Karyawan &rarr;</b></span>
+                        </div>
+
+                        <div id="kartuOwner" class="kartu-peran" onclick="pilihPeran('owner')">
+                            <div class="ikon-peran-owner">&#128202;</div>
+                            <h3 class="judul-kartu-peran">Owner (Pemilik)</h3>
+                            <p class="ket-kartu-peran">
+                                Memantau total pendapatan, grafik tren penjualan, dan analisis produk terlaris.
+                            </p>
+                            <span class="link-pilih-peran"><b>Pilih Login Owner &rarr;</b></span>
+                        </div>
+                    </div>
+
+                    <div class="kartu-qr-login" id="scan-kartu">
+                        <div class="header-qr">
+                            <div>
+                                <h3 class="judul-qr">Login Cepat Scan QR Kartu Akses</h3>
+                                <p class="sub-qr">Arahkan kode QR dari halaman kartu_qr.html ke depan kamera</p>
+                            </div>
+                            <button type="button" id="tombolKameraLogin" class="tombol-kamera" onclick="aturKameraLogin()">
+                                <b>Buka Kamera</b>
+                            </button>
+                        </div>
+
+                        <div class="area-kamera">
+                            <video id="videoKameraLogin" autoplay playsinline></video>
+                            <canvas id="kanvasPemindai"></canvas>
+
+                            <div id="standbyKameraLogin" class="info-standby-qr">
+                                <b>Kamera Pemindai Kartu QR Siap Digunakan</b><br>
+                                Klik tombol <b>Buka Kamera</b> di atas untuk memindai QR Code ID Karyawan atau Owner.
+                            </div>
+                        </div>
+
+                        <p id="statusQrLogin" class="status-qr-teks">Status: Menunggu aktivasi kamera</p>
+                    </div>
+                </div>
+
+                <div class="kartu-login" id="form-login">
+                    <div class="grup-tab-login">
+                        <button type="button" id="tabKaryawan" class="tab-login aktif" onclick="pilihPeran('karyawan')">
+                            <b>Login Karyawan</b>
+                        </button>
+                        <button type="button" id="tabOwner" class="tab-login" onclick="pilihPeran('owner')">
+                            <b>Login Owner</b>
+                        </button>
+                    </div>
+
+                    <h2 id="judulFormLogin" class="judul-form-login">Masuk Sebagai Karyawan</h2>
+                    <p id="subjudulFormLogin" class="subjudul-form-login">
+                        Masukkan username dan kata sandi akun Karyawan operasional.
+                    </p>
+
+                    <form method="post" action="../karyawan/karyawan_dashboard.html" onsubmit="return prosesLogin()">
+                        <div class="grup-input">
+                            <label class="label-form"><b>Jenis Akses Pengguna:</b></label>
+                            <label class="pilihan-radio">
+                                <input type="radio" id="radioKaryawan" name="peran" value="karyawan" checked onclick="pilihPeran('karyawan')"> Karyawan
+                            </label>
+                            <label class="pilihan-radio">
+                                <input type="radio" id="radioOwner" name="peran" value="owner" onclick="pilihPeran('owner')"> Owner
+                            </label>
+                        </div>
+
+                        <div class="grup-input">
+                            <label class="label-form"><b>Username / ID Pengguna</b></label>
+                            <input type="text" id="inputUsername" name="username" size="30" placeholder="Masukkan username (contoh: karyawan)" class="kolom-input">
+                        </div>
+
+                        <div class="grup-input">
+                            <label class="label-form"><b>Kata Sandi (Password)</b></label>
+                            <input type="password" id="inputPassword" name="password" size="30" placeholder="Masukkan kata sandi" class="kolom-input">
+                        </div>
+
+                        <div class="grup-input">
+                            <label class="label-form"><b>Lokasi Cabang / Operasional</b></label>
+                            <select name="cabang" size="1" class="kolom-input">
+                                <option value="malang_pusat" selected>FS Hampers - Toko Pusat Malang</option>
+                                <option value="cabang_dieng">FS Hampers - Galeri Dieng</option>
+                                <option value="gudang_utama">Gudang Produksi &amp; Pengemasan</option>
+                            </select>
+                        </div>
+
+                        <div class="baris-ingat">
+                            <label>
+                                <input type="checkbox" name="ingat" checked> Ingat sesi login saya
+                            </label>
+                        </div>
+
+                        <div class="grup-tombol-form">
+                            <input type="submit" value="Masuk ke Sistem" class="tombol-masuk">
+                            <input type="reset" value="Reset" class="tombol-reset">
+                        </div>
+
+                        <div id="kotakPesanLogin" class="kotak-pesan-login"></div>
+                        <div id="kotakPesanSukses" class="kotak-pesan-sukses"></div>
+                    </form>
+
+                    <div class="info-akun-demo">
+                        <b>Panduan Akun Uji Coba:</b><br>
+                        &bull; <b>Karyawan:</b> Username <b>karyawan</b> | Password <b>karyawan123</b> (Menuju Dashboard)<br>
+                        &bull; <b>Owner:</b> Username <b>owner</b> | Password <b>owner123</b> (Menuju Laporan Penjualan)
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <script src="js/index.js"></script>
+
+</body>
+</html>
