@@ -1,0 +1,347 @@
+* {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f6f1e9;
+            color: #261d18;
+            line-height: 1.5;
+        }
+
+        .layout-utama {
+            display: grid;
+            grid-template-columns: 230px 1fr;
+        }
+
+        .sidebar {
+            background-color: #1c1613;
+            color: #d6cfc9;
+            padding: 24px 16px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .logo-sidebar {
+            display: flex;
+            align-items: center;
+            text-decoration: none;
+            color: #ffffff;
+            font-family: Georgia, serif;
+            font-size: 16px;
+            padding: 0 8px;
+            margin-bottom: 32px;
+        }
+
+        .ikon-logo {
+            display: inline-block;
+            width: 26px;
+            height: 26px;
+            line-height: 26px;
+            text-align: center;
+            background-color: #cf9687;
+            color: #ffffff;
+            border-radius: 50%;
+            font-family: Arial, sans-serif;
+            font-size: 10px;
+            margin-right: 10px;
+        }
+
+        .menu-sidebar ul {
+            list-style: none;
+        }
+
+        .menu-sidebar ul li {
+            margin-bottom: 6px;
+        }
+
+        .menu-sidebar ul li a {
+            display: flex;
+            align-items: center;
+            display: block;
+            text-decoration: none;
+            color: #9e948e;
+            font-size: 12px;
+            padding: 10px 14px;
+            border-radius: 8px;
+            transition: 0.3s;
+        }
+
+        .menu-sidebar ul li a:hover {
+            color: #ffffff;
+            background-color: #2c231e;
+        }
+
+        .menu-sidebar ul li a.aktif {
+            background-color: #2c231e;
+            color: #ffffff;
+        }
+
+        .ikon-menu {
+            display: inline-block;
+            width: 18px;
+            margin-right: 6px;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .ikon-menu img {
+            display: inline-block;
+            margin-right: 6px;
+            justify-content: center;
+            width: 100%;
+            height: 100%;
+        }
+
+        .profil-sidebar {
+            display: flex;
+            align-items: center;
+            padding: 12px 8px 0 8px;
+            margin-top: 40px;
+        }
+
+        .foto-admin {
+            width: 32px;
+            height: 32px;
+            background-color: #ffffff;
+            border-radius: 50%;
+            margin-right: 10px;
+        }
+
+        .nama-admin {
+            font-size: 12px;
+            color: #ffffff;
+        }
+
+        .peran-admin {
+            font-size: 11px;
+            color: #9e948e;
+            text-decoration: none;
+        }
+
+        .konten-utama {
+            padding: 28px 36px 45px 36px;
+        }
+
+        .header-atas {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 22px;
+            gap: 16px;
+        }
+
+        .judul-halaman {
+            font-family: Georgia, serif;
+            font-size: 26px;
+            color: #261d18;
+        }
+
+        .kanan-header {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+        }
+
+        .kotak-cari {
+            width: 280px;
+            max-width: 100%;
+            background-color: #ffffff;
+            border: 1px solid #e6dfd5;
+            border-radius: 8px;
+            padding: 8px 14px;
+            display: flex;
+            align-items: center;
+        }
+
+        .ikon-cari {
+            color: #9e948e;
+            font-size: 12px;
+            margin-right: 8px;
+        }
+
+        .input-cari {
+            border: none;
+            width: 100%;
+            font-family: Arial, sans-serif;
+            font-size: 11.5px;
+            color: #261d18;
+        }
+
+        .tombol-lonceng {
+            display: inline-block;
+            width: 32px;
+            height: 32px;
+            line-height: 32px;
+            text-align: center;
+            background-color: #ffffff;
+            border: 1px solid #e6dfd5;
+            border-radius: 50%;
+            color: #261d18;
+            text-decoration: none;
+            font-size: 13px;
+        }
+
+        .teks-user-atas {
+            font-size: 12px;
+            color: #261d18;
+        }
+
+        .baris-kategori {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 20px;
+            gap: 12px;
+        }
+
+        .grup-tab {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+
+        .tab-kategori {
+            display: inline-block;
+            background-color: #ffffff;
+            border: 1px solid #e6dfd5;
+            border-radius: 8px;
+            padding: 7px 14px;
+            font-size: 11px;
+            color: #261d18;
+            text-decoration: none;
+        }
+
+        .tab-kategori.aktif {
+            background-color: #261d18;
+            border-color: #261d18;
+            color: #ffffff;
+        }
+
+        .jumlah-tab {
+            display: inline-block;
+            background-color: #f9ebe7;
+            color: #9e5a49;
+            font-size: 10px;
+            padding: 1px 6px;
+            border-radius: 4px;
+            margin-left: 6px;
+        }
+
+        .tab-kategori.aktif .jumlah-tab {
+            background-color: #cf9687;
+            color: #261d18;
+        }
+
+        .tombol-tambah {
+            background-color: #261d18;
+            color: #ffffff;
+            text-decoration: none;
+            font-size: 11px;
+            padding: 9px 18px;
+            border-radius: 8px;
+            transition: 0.3s;
+        }
+
+        .tombol-tambah:hover {
+            background-color: #42342c;
+        }
+
+        .kartu {
+            background-color: #ffffff;
+            border: 1px solid #ebe4da;
+            border-radius: 12px;
+            padding: 20px;
+        }
+
+        .tabel-produk {
+            width: 100%;
+            text-align: left;
+            font-size: 11.5px;
+        }
+
+        .tabel-produk th {
+            color: #7a7069;
+            padding: 10px 10px 14px 10px;
+            border-bottom: 1px solid #f0eae1;
+        }
+
+        .tabel-produk td {
+            padding: 15px 10px;
+            border-bottom: 1px solid #f0eae1;
+            color: #261d18;
+        }
+
+        .teks-kategori {
+            color: #7a7069;
+        }
+
+        .stok-rendah {
+            color: #d97724;
+        }
+
+        .status-aman {
+            display: inline-block;
+            background-color: #e8f5ed;
+            color: #2e7d4f;
+            font-size: 10px;
+            padding: 4px 10px;
+            border-radius: 10px;
+        }
+
+        .status-menipis {
+            display: inline-block;
+            background-color: #f9eadb;
+            color: #b4692e;
+            font-size: 10px;
+            padding: 4px 10px;
+            border-radius: 10px;
+        }
+
+        .status-habis {
+            display: inline-block;
+            background-color: #f5e8f2;
+            color: #8e4a7e;
+            font-size: 10px;
+            padding: 4px 10px;
+            border-radius: 10px;
+        }
+
+        .tombol-edit {
+            display: inline-block;
+            background-color: #f9ebe7;
+            color: #9e5a49;
+            text-decoration: none;
+            font-size: 10.5px;
+            padding: 5px 12px;
+            border-radius: 6px;
+        }
+
+        .tombol-edit:hover {
+            background-color: #f2dbd4;
+        }
+
+        .catatan-bawah-tabel {
+            font-size: 11px;
+            color: #9e948e;
+            margin-top: 16px;
+        }
+
+        @media only screen and (max-width: 768px) {
+            .layout-utama {
+                grid-template-columns: 1fr;
+            }
+
+            .konten-utama {
+                padding: 20px;
+            }
+
+            .header-atas,
+            .baris-kategori {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+        }
