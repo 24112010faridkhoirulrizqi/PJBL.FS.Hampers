@@ -1,0 +1,168 @@
+.profil-section {
+            padding: 60px 0;
+            background-color: #faf7f8;
+            min-height: 75vh;
+        }
+        .grid-profil {
+            display: grid;
+            grid-template-columns: 300px 1fr;
+            gap: 30px;
+            align-items: start;
+        }
+        .kartu-profil-kiri,
+        .kartu-profil-kanan {
+            background: #ffffff;
+            border-radius: 16px;
+            padding: 30px;
+            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.05);
+        }
+        .info-singkat {
+            text-align: center;
+            padding-bottom: 20px;
+            border-bottom: 1px solid #eeeeee;
+            margin-bottom: 20px;
+        }
+        .avatar-bulat {
+            width: 84px;
+            height: 84px;
+            border-radius: 50%;
+            background: #b85d79;
+            color: #ffffff;
+            font-size: 32px;
+            font-weight: bold;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 14px;
+        }
+        .info-singkat h3 {
+            margin: 0 0 6px;
+            color: #2c2c2c;
+        }
+        .info-singkat p {
+            margin: 0;
+            font-size: 14px;
+            color: #777777;
+        }
+        .menu-profil {
+            list-style: none;
+            padding: 0;
+            margin: 0 0 24px;
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+        }
+        .menu-profil button {
+            width: 100%;
+            text-align: left;
+            padding: 12px 16px;
+            border: none;
+            background: transparent;
+            border-radius: 10px;
+            font-size: 15px;
+            font-weight: 600;
+            color: #555555;
+            cursor: pointer;
+            transition: 0.2s;
+        }
+        .menu-profil button:hover,
+        .menu-profil button.aktif-tab {
+            background: #fdf2f5;
+            color: #b85d79;
+        }
+        .tombol-logout {
+            width: 100%;
+            padding: 12px;
+            border: 1.5px solid #dc3545;
+            background: #ffffff;
+            color: #dc3545;
+            border-radius: 10px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+        .tombol-logout:hover {
+            background: #dc3545;
+            color: #ffffff;
+        }
+        .judul-tab {
+            margin-top: 0;
+            margin-bottom: 20px;
+            padding-bottom: 14px;
+            border-bottom: 1px solid #eeeeee;
+            color: #2c2c2c;
+        }
+        .grup-input {
+            margin-bottom: 18px;
+        }
+        .grup-input label {
+            display: block;
+            font-weight: 600;
+            margin-bottom: 8px;
+            color: #333333;
+            font-size: 14px;
+        }
+        .grup-input input,
+        .grup-input textarea {
+            width: 100%;
+            padding: 12px 14px;
+            border: 1px solid #dddddd;
+            border-radius: 10px;
+            font-size: 14px;
+            font-family: inherit;
+            box-sizing: border-box;
+        }
+        .grup-input input:focus,
+        .grup-input textarea:focus {
+            outline: none;
+            border-color: #b85d79;
+        }
+        .notifikasi-sukses {
+            display: none;
+            background: #e8f7ee;
+            color: #1e7e34;
+            padding: 12px 16px;
+            border-radius: 10px;
+            margin-bottom: 18px;
+            font-size: 14px;
+            font-weight: 600;
+        }
+        .item-pesanan {
+            border: 1px solid #eeeeee;
+            border-radius: 12px;
+            padding: 18px;
+            margin-bottom: 14px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+        .item-pesanan h4 {
+            margin: 0 0 6px;
+            color: #2c2c2c;
+        }
+        .item-pesanan p {
+            margin: 0;
+            font-size: 14px;
+            color: #666666;
+        }
+        .badge-status {
+            padding: 6px 14px;
+            border-radius: 20px;
+            font-size: 13px;
+            font-weight: bold;
+            background: #fdf2f5;
+            color: #b85d79;
+        }
+        .tab-konten {
+            display: none;
+        }
+        .tab-konten.aktif {
+            display: block;
+        }
+        @media (max-width: 768px) {
+            .grid-profil {
+                grid-template-columns: 1fr;
+            }
+        }

@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pilih Akun Google - FS Hampers</title>
+    <link rel="stylesheet" href="css/ggl login.css">
+</head>
+<body>
+
+    <!-- Bagian Header Website -->
+    <header>
+        <a href="index.html" class="logo">
+            <span class="ikon-logo">FS</span>
+            <b>FS Hampers</b>
+        </a>
+
+        <nav>
+            <ul>
+                <li><a href="index.html">Beranda</a></li>
+                <li><a href="ggl login.html" class="aktif">Akun Google</a></li>
+            </ul>
+        </nav>
+
+        <div></div>
+    </header>
+
+    <!-- Bagian Utama Pilih Akun Google -->
+    <section class="halaman-google">
+        <div class="kartu-google">
+            <p class="label-google"><b>GOOGLE SIGN-IN</b></p>
+            <h1>Pilih akun Google Anda</h1>
+            <p class="subjudul-google">
+                untuk melanjutkan transaksi di <span class="teks-merek">FS Hampers</span>
+            </p>
+
+            <!-- Kotak Keterangan Koneksi Aman -->
+            <div class="kotak-aman">
+                &#128274; Koneksi Aman. Google hanya membagikan info publik terverifikasi.
+            </div>
+
+            <!-- Pilihan Akun 1 -->
+            <div class="kartu-akun" onclick="pilihAkunGoogle('Farid Khoirul Rizqi', 'faridkhoirulrizqi16@gmail.com')">
+                <div class="info-akun">
+                    <div class="avatar-akun">FKR</div>
+                    <div>
+                        <p class="nama-akun"><b>Farid Khoirul Rizqi</b></p>
+                        <p class="email-akun">faridkhoirulrizqi16@gmail.com</p>
+                    </div>
+                </div>
+                <span class="panah-akun">&rsaquo;</span>
+            </div>
+
+            <!-- Pilihan Akun 2 -->
+            <div class="kartu-akun" onclick="pilihAkunGoogle('Syafaqyuuu', 'syafaqyuuu27@gmail.com')">
+                <div class="info-akun">
+                    <div class="avatar-akun">SFQ</div>
+                    <div>
+                        <p class="nama-akun"><b>Syafaqyuuu</b></p>
+                        <p class="email-akun">syafaqyuuu27@gmail.com</p>
+                    </div>
+                </div>
+                <span class="panah-akun">&rsaquo;</span>
+            </div>
+
+            <!-- Pilihan Gunakan Akun Lain -->
+            <div class="kartu-akun-lain" onclick="gunakanAkunLain()">
+                <div class="info-akun">
+                    <div class="avatar-tambah">+</div>
+                    <div>
+                        <p class="nama-akun"><b>Gunakan akun lain</b></p>
+                        <p class="email-akun">Tambahkan atau masuk dengan email berbeda</p>
+                    </div>
+                </div>
+                <span class="panah-akun">&rsaquo;</span>
+            </div>
+
+            <!-- Keterangan Persyaratan Layanan & Privasi -->
+            <p class="teks-privasi">
+                Untuk melanjutkan, Google akan membagikan nama, alamat email, preferensi bahasa, dan foto profil Anda dengan FS Hampers. Sebelum menggunakan aplikasi ini, Anda dapat meninjau
+                <a href="#" class="link-aksen">Persyaratan Layanan</a> dan
+                <a href="#" class="link-aksen">Kebijakan Privasi</a> FS Hampers Indonesia.
+            </p>
+
+            <hr class="garis-pemisah">
+
+            <!-- Tombol Batal & Kembali -->
+            <a href="login.html" class="tombol-batal">Batal &amp; Kembali ke Halaman Login</a>
+        </div>
+    </section>
+
+    <!-- Bagian Footer Website -->
+    <footer>
+        <div class="wadah">
+            <div class="grid-footer">
+                <div>
+                    <div class="logo-footer">
+                        <span class="ikon-logo">FS</span>
+                        <b>FS Hampers</b>
+                    </div>
+                    <p class="deskripsi-footer">
+                        Kurasi kebahagiaan untuk momen paling berharga dalam hidup Anda.
+                        Custom hampers premium dengan sentuhan personal khas Indonesia.
+                    </p>
+                    <div class="sosmed-footer">
+                        <a href="#" title="Instagram">IG</a>
+                        <a href="#" title="Facebook">FB</a>
+                        <a href="#" title="YouTube">YT</a>
+                    </div>
+                </div>
+
+                <div class="kolom-footer">
+                    <h4>Navigasi</h4>
+                    <ul>
+                        <li><a href="#">Katalog Utama</a></li>
+                        <li><a href="#">Customizer 3D</a></li>
+                        <li><a href="#">Lacak Pesanan</a></li>
+                        <li><a href="#">Kebijakan Pengembalian</a></li>
+                    </ul>
+                </div>
+
+                <div class="kolom-footer">
+                    <h4>Momen Spesial</h4>
+                    <ul>
+                        <li><a href="#">Kado Ulang Tahun</a></li>
+                        <li><a href="#">Hampers Kelulusan</a></li>
+                        <li><a href="#">Hadiah Anniversary</a></li>
+                        <li><a href="#">Paket Valentine</a></li>
+                    </ul>
+                </div>
+
+                <div class="kolom-footer">
+                    <h4>Hubungi Kami</h4>
+                    <ul>
+                        <li>WhatsApp: +62 812-3456-789</li>
+                        <li>Email: hello@fshampers.co.id</li>
+                        <li>Alamat: Kasin, Malang</li>
+                        <li><a href="#">Bantuan / FAQ</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <hr class="garis-footer">
+
+            <div class="bawah-footer">
+                <p>&copy; 2026 FS Hampers Indonesia. Hak Cipta Dilindungi.</p>
+                <p>Dibuat dengan penuh cinta di Malang</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/ggl login.js"></script>
+
+</body>
+</html>

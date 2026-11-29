@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profil Saya - FS Hampers</title>
+    <link rel="stylesheet" href="css/index.css">
+    <link rel="stylesheet" href="css/profil.css">
+</head>
+<body>
+
+    <header>
+        <a href="index.html" class="logo">
+            <span class="ikon-logo"><img src="../bahan/logo.png" alt="Logo FS Hampers"></span>
+            <b>FS Hampers</b>
+        </a>
+
+        <nav>
+            <ul>
+                <li><a href="index.html">Beranda</a></li>
+                <li><a href="customizer_wadah.html">Customizer</a></li>
+                <li><a href="katalog.html">Katalog</a></li>
+            </ul>
+        </nav>
+
+        <div class="menu-kanan">
+            <a href="customizer_wadah.html" class="ikon-keranjang" title="Keranjang Belanja">
+                <img src="../bahan/keranjang.png" alt="Keranjang Belanja">
+            </a>
+            <a href="profil.html" class="tombol-masuk" id="btn-auth">Profil</a>
+        </div>
+    </header>
+
+    <section class="profil-section">
+        <div class="wadah grid-profil">
+            <!-- Kolom Kiri: Kartu Akun & Navigasi -->
+            <div class="kartu-profil-kiri">
+                <div class="info-singkat">
+                    <div class="avatar-bulat" id="avatar-inisial">U</div>
+                    <h3 id="tampil-nama">Pengguna FS Hampers</h3>
+                    <p id="tampil-email">pelanggan@fshampers.co.id</p>
+                </div>
+
+                <ul class="menu-profil">
+                    <li>
+                        <button type="button" class="aktif-tab" onclick="bukaTab('tab-biodata', this)">
+                            Informasi Akun
+                        </button>
+                    </li>
+                    <li>
+                        <button type="button" onclick="bukaTab('tab-pesanan', this)">
+                            Riwayat Pesanan
+                        </button>
+                    </li>
+                </ul>
+
+                <button type="button" class="tombol-logout" onclick="logoutUser()">
+                    Keluar dari Akun
+                </button>
+            </div>
+
+            <!-- Kolom Kanan: Konten Tab -->
+            <div class="kartu-profil-kanan">
+                <!-- Tab 1: Edit Biodata -->
+                <div id="tab-biodata" class="tab-konten aktif">
+                    <h2 class="judul-tab">Informasi Akun & Pengiriman</h2>
+
+                    <div id="pesan-simpan" class="notifikasi-sukses">
+                        Perubahan profil Anda berhasil disimpan!
+                    </div>
+
+                    <form id="form-profil" onsubmit="simpanProfil(event)">
+                        <div class="grup-input">
+                            <label for="input-nama">Nama Lengkap</label>
+                            <input type="text" id="input-nama" required placeholder="Masukkan nama lengkap">
+                        </div>
+
+                        <div class="grup-input">
+                            <label for="input-email">Alamat Email</label>
+                            <input type="email" id="input-email" required placeholder="contoh@email.com">
+                        </div>
+
+                        <div class="grup-input">
+                            <label for="input-telepon">Nomor WhatsApp / Telepon</label>
+                            <input type="tel" id="input-telepon" placeholder="0812-xxxx-xxxx">
+                        </div>
+
+                        <div class="grup-input">
+                            <label for="input-alamat">Alamat Pengiriman Utama</label>
+                            <textarea id="input-alamat" rows="3" placeholder="Masukkan alamat lengkap penerima hampers"></textarea>
+                        </div>
+
+                        <button type="submit" class="tombol-utama" style="border: none; cursor: pointer;">
+                            Simpan Perubahan
+                        </button>
+                    </form>
+                </div>
+
+                <!-- Tab 2: Riwayat Pesanan -->
+                <div id="tab-pesanan" class="tab-konten">
+                    <h2 class="judul-tab">Riwayat Pesanan Hampers</h2>
+
+                    <div class="item-pesanan">
+                        <div>
+                            <h4>Hampers Custom Eksklusif #FS-202601</h4>
+                            <p>Kotak Premium + Mawar Segar + Coklat & Kartu Ucapan Emas</p>
+                        </div>
+                        <span class="badge-status">Sedang Dirakit</span>
+                    </div>
+
+                    <div class="item-pesanan">
+                        <div>
+                            <h4>Buket Boneka Wisuda #FS-202589</h4>
+                            <p>Wrapping Pastel Pink + Boneka Kelinci + Kartu Ucapan</p>
+                        </div>
+                        <span class="badge-status" style="background: #e8f7ee; color: #1e7e34;">Selesai Dikirim</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer id="kontak">
+        <div class="wadah">
+            <div class="grid-footer">
+                <div>
+                    <div class="logo-footer">
+                        <span class="ikon-logo"><img src="../bahan/logo.png" alt="Logo FS Hampers"></span>
+                        <b>FS Hampers</b>
+                    </div>
+                    <p class="deskripsi-footer">
+                        Kurasi kebahagiaan untuk momen paling berharga dalam hidup Anda.
+                        Custom hampers premium dengan sentuhan personal khas Indonesia.
+                    </p>
+                    <div class="sosmed-footer">
+                        <a href="#kontak" title="Instagram">IG</a>
+                        <a href="#kontak" title="Facebook">FB</a>
+                        <a href="#kontak" title="YouTube">YT</a>
+                    </div>
+                </div>
+
+                <div class="kolom-footer">
+                    <h4>Navigasi</h4>
+                    <ul>
+                        <li><a href="katalog.html">Katalog Utama</a></li>
+                        <li><a href="customizer_wadah.html">Customizer 3D</a></li>
+                        <li><a href="#kontak">Lacak Pesanan</a></li>
+                        <li><a href="#kontak">Kebijakan Pengembalian</a></li>
+                    </ul>
+                </div>
+
+                <div class="kolom-footer">
+                    <h4>Momen Spesial</h4>
+                    <ul>
+                        <li><a href="katalog.html">Kado Ulang Tahun</a></li>
+                        <li><a href="katalog.html">Hampers Wisuda</a></li>
+                        <li><a href="katalog.html">Hadiah Anniversary</a></li>
+                        <li><a href="katalog.html">Paket Valentine</a></li>
+                    </ul>
+                </div>
+
+                <div class="kolom-footer">
+                    <h4>Hubungi Kami</h4>
+                    <ul>
+                        <li>WhatsApp: +62 812-3456-789</li>
+                        <li>Email: halo@fshampers.co.id</li>
+                        <li>Alamat: Kediri, Malang</li>
+                        <li><a href="#kontak">Bantuan / FAQ</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <hr class="garis-footer">
+
+            <div class="bawah-footer">
+                <p>&copy; 2026 FS Hampers Indonesia. Hak Cipta Dilindungi.</p>
+                <p>Dibuat dengan penuh cinta di Malang</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/profil.js"></script>
+    <script>
+        
+        if (localStorage.getItem("isLoggedIn") !== "true") {
+            window.location.href = "belum_login.html";
+        }
+    </script>
+    </body>
+</html>
