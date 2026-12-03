@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - FS Hampers</title>
+    <link rel="stylesheet" href="css/login.css">
+</head>
+<body>
+    <section class="halaman-login">
+        <div class="wadah grid-login">
+
+            <div class="kartu-form">
+                <h1>Selamat Datang Kembali</h1>
+                <p class="subjudul-login">
+                    Masuk ke akun Anda untuk melanjutkan pemesanan hampers personal Anda.
+                </p>
+
+                <a href="ggl login.html" class="tombol-google">
+                    <span class="ikon-google"><b>G</b></span>
+                    <b>Masuk dengan Google</b>
+                </a>
+
+                <div class="pemisah-atau">
+                    <hr>
+                    <span>ATAU</span>
+                    <hr>
+                </div>
+
+                <form id="formLogin" action="" method="post">
+                    <p class="label-form"><b>Username</b></p>
+                    <input type="text" id="username" name="username" value="" class="input-form" placeholder="masukkan username Anda" required>
+
+                    <p class="label-form"><b>Kata Sandi</b></p>
+                    <div class="wadah-sandi">
+                        <input type="password" id="password" name="password" value="" class="input-form" placeholder="masukkan kata sandi Anda" required>
+                        <span id="togglePassword" class="ikon-mata">&#128065;</span>
+                    </div>
+
+                    <div class="baris-opsi">
+                        <span>
+                            <input type="checkbox" name="ingat"> Ingat saya
+                        </span>
+                        <a href="#" class="link-sandi">Lupa Kata Sandi?</a>
+                    </div>
+
+                    <input type="submit" name="login" value="Masuk Ke Akun" class="tombol-submit">
+                </form>
+
+                <p class="teks-daftar">
+                    Belum memiliki akun? <a href="register.html"><b>Daftar Sekarang</b></a>
+                </p>
+            </div>
+
+            <div class="kartu-gambar">
+                <h2>
+                    "Hampers kustom tercantik untuk merayakan setiap momen penuh kehangatan."
+                </h2>
+                <p>
+                    Setiap detail dirangkai khusus dengan cinta dan cita rasa premium di Malang, Jawa Timur.
+                </p>
+            </div>
+
+        </div>
+    </section>
+    <script src="js/login.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout Pesanan - FS Hampers</title>
+    <link rel="stylesheet" href="css/checkout.css">
+</head>
+<body>
+    <header>
+        <a href="index.html" class="logo">
+            <span class="ikon-logo"><img src="../bahan/logo.png" alt="Logo FS Hampers"></span>
+            <b>FS Hampers</b>
+        </a>
+
+        <nav>
+            <ul>
+                <li><a href="index.html">Beranda</a></li>
+                <li><a href="customizer_wadah.html">Customizer</a></li>
+                <li><a href="katalog.html">Katalog</a></li>
+                <li><a href="checkout.html" class="aktif">Checkout</a></li>
+            </ul>
+        </nav>
+
+        <div class="menu-kanan">
+            <a href="customizer_wadah.html" class="ikon-keranjang" title="Keranjang Belanja">
+                <img src="../bahan/keranjang.png" alt="Keranjang Belanja">
+            </a>
+            <a href="login.html" class="tombol-masuk" id="btn-auth">Masuk / Daftar</a>
+        </div>
+    </header>
+
+    <section class="bagian-checkout">
+        <div class="wadah">
+            <div class="grid-checkout">
+
+                <div>
+                    <h1 class="judul-utama">Ringkasan Pesanan Anda</h1>
+
+                    <div class="kartu-putih">
+                        <div class="grid-produk">
+                            <img src="../bahan/tea putih.jpg" alt="Hampers Kustom Anda" class="gambar-produk" id="checkout-gambar-produk">
+
+                            <div>
+                                <h2 class="judul-kartu">Hampers Kustom Anda</h2>
+                                <ul class="daftar-komponen" id="checkout-daftar-komponen">
+                                    <li>Wadah: Keranjang Anyam</li>
+                                    <li>Paket Tea Time &amp; Bakery (Manis &amp; Hangat)</li>
+                                    <li>Pita: Krem / Off-White (Satin atau Katun Blend) &amp; Wrapping (Free)</li>
+                                    <li>Premium Greeting Card (Free)</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="kartu-putih">
+                        <div class="grid-ucapan">
+                            <img src="../bahan/kartu ucapan.jpg" alt="Kartu Ucapan" class="gambar-produk">
+
+                            <div>
+                                <h2 class="judul-kartu">Kartu Ucapan</h2>
+                                <textarea name="isi_ucapan" id="isi-ucapan" rows="4" maxlength="200" class="kotak-ucapan" placeholder="Kata Kata Hari ini"></textarea>
+                                <p class="hitung-karakter" id="hitung-karakter">0/200 karakter</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="kartu-putih">
+                        <h2 class="judul-rincian">Rincian Item &amp; Harga</h2>
+
+                        <div class="baris-harga">
+                            <span id="rincian-nama-wadah">Keranjang Anyam</span>
+                            <span class="harga-item"><b id="rincian-harga-wadah">Rp 25.000</b></span>
+                        </div>
+
+                        <div class="baris-harga">
+                            <span id="rincian-nama-isi">Paket Tea Time &amp; Bakery (Manis &amp; Hangat)</span>
+                            <span class="harga-item"><b id="rincian-harga-isi">Rp 165.000</b></span>
+                        </div>
+
+                        <div class="baris-harga">
+                            <span id="rincian-nama-pita">Pita: Krem / Off-White (Satin atau Katun Blend) &amp; Wrapping (Free)</span>
+                            <span class="harga-item"><b id="rincian-harga-pita">Rp 0</b></span>
+                        </div>
+
+                        <div class="baris-harga">
+                            <span>Premium Greeting Card (Free)</span>
+                            <span class="harga-item"><b>Rp 0</b></span>
+                        </div>
+
+                        <hr class="garis-pemisah">
+
+                        <div class="baris-harga">
+                            <span>Subtotal Produk</span>
+                            <span class="harga-item"><b id="rincian-subtotal">Rp 190.000</b></span>
+                        </div>
+
+                        <div class="baris-harga">
+                            <span id="rincian-label-ongkir">Biaya Pengiriman (Kurir Instan)</span>
+                            <span class="harga-item"><b id="rincian-harga-ongkir">Rp 25.000</b></span>
+                        </div>
+
+                        <hr class="garis-pemisah">
+
+                        <div class="baris-total">
+                            <span class="label-total"><b>Total Bayar</b></span>
+                            <span class="nominal-total"><b id="rincian-total-bayar">Rp 215.000</b></span>
+                        </div>
+                    </div>
+                </div>
+
+                <div>
+                    <h2 class="judul-kanan">Detail Penerima &amp; Kirim</h2>
+
+                    <div class="kartu-putih">
+                        <form action="" method="post" id="form-checkout">
+                            <div class="grup-form">
+                                <p class="label-form"><b>Nama Penerima</b></p>
+                                <input type="text" name="nama_penerima" id="nama-penerima" placeholder="Masukkan Nama Penerima" class="input-teks" required>
+                            </div>
+
+                            <div class="grup-form">
+                                <p class="label-form"><b>Nomor WhatsApp Penerima</b></p>
+                                <div class="grid-wa">
+                                    <div class="kode-negara"><b>+62</b></div>
+                                    <input type="text" name="nomor_wa" id="nomor-wa" value="" class="input-teks" placeholder="Masukkan Nomor WhatsApp" required>
+                                </div>
+                            </div>
+
+                            <div class="grup-form">
+                                <p class="label-form"><b>Metode Pengiriman</b></p>
+                                <div class="grid-metode">
+                                    <div class="kartu-metode aktif" data-metode="Kurir Instan" data-ongkir="25000">
+                                        <p class="judul-metode"><b>Kurir Instan</b></p>
+                                        <p class="ket-metode">Biaya Rp 25.000</p>
+                                    </div>
+
+                                    <div class="kartu-metode" data-metode="Ambil di Toko" data-ongkir="0">
+                                        <p class="judul-metode"><b>Ambil di Toko</b></p>
+                                        <p class="ket-metode">Gratis tanpa biaya</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="grup-form">
+                                <p class="label-form" id="label-tanggal"><b>Tanggal Pengiriman</b></p>
+                                <div class="wadah-tanggal">
+                                    <input type="date" name="tanggal_kirim" id="tanggal-kirim" value="" class="input-teks" required>
+                                    <span class="ikon-kalender">&#128197;</span>
+                                </div>
+                                <p class="catatan-tanggal">
+                                    * Pemesanan hampers custom wajib dilakukan minimum H-2 sebelum kirim/ambil.
+                                </p>
+                            </div>
+
+                            <div class="grup-form" id="grup-alamat-kirim">
+                                <p class="label-form"><b>Alamat Lengkap Pengiriman</b></p>
+                                <textarea name="alamat_lengkap" id="alamat-lengkap" rows="4" class="input-alamat" required placeholder="Masukkan alamat lengkap pengiriman..."></textarea>
+                            </div>
+
+                            <div class="grup-form info-lokasi-toko" id="info-ambil-toko">
+                                <strong>Lokasi Pengambilan: Toko Utama FS Hampers</strong>
+                                Jl. Kasin, Kec. Klojen, Kota Malang, Jawa Timur<br>
+                                Jam Operasional: Setiap Hari (09.00 - 20.00 WIB)<br>
+                                <em style="color:#cf9687;">* Kode QR pengambilan akan muncul otomatis setelah pembayaran berhasil.</em>
+                            </div>
+
+                            <button type="submit" class="tombol-konfirmasi">
+                                <b>Konfirmasi &amp; Pilih Metode Pembayaran</b>
+                            </button>
+                        </form>
+                    </div>
+
+                    <div id="bagian-metode-pembayaran">
+                        <h2 class="judul-pembayaran">Metode Pembayaran</h2>
+
+                        <div class="kartu-putih">
+                            <h3 class="judul-pilih-pembayaran">Pilih Pembayaran</h3>
+
+                            <div class="opsi-pembayaran aktif" data-pembayaran="Virtual Account Bank">
+                                <span class="lingkaran-radio"></span>
+                                <span>Virtual Account Bank</span>
+                            </div>
+                            <div class="detail-sub-pembayaran" id="sub-va-bank">
+                                <p class="label-sub-pembayaran">Pilih Bank Virtual Account:</p>
+                                <div class="grid-pilihan-bank">
+                                    <div class="kartu-bank aktif" data-bank="BCA Virtual Account" data-va="88012 0812 3456 789">BCA VA</div>
+                                    <div class="kartu-bank" data-bank="Mandiri Virtual Account" data-va="89022 0812 3456 789">Mandiri VA</div>
+                                    <div class="kartu-bank" data-bank="BNI Virtual Account" data-va="82410 0812 3456 789">BNI VA</div>
+                                    <div class="kartu-bank" data-bank="BRI Virtual Account" data-va="26215 0812 3456 789">BRI VA</div>
+                                </div>
+                                <div class="kotak-nomor-va">
+                                    <div>
+                                        <p style="font-size:10px; color:#7a7069;" id="nama-bank-terpilih">BCA Virtual Account</p>
+                                        <p class="teks-nomor-va" id="nomor-va-terpilih">88012 0812 3456 789</p>
+                                    </div>
+                                    <button type="button" class="tombol-salin" id="tombol-salin-va">Salin No. VA</button>
+                                </div>
+                            </div>
+
+                            <div class="opsi-pembayaran" data-pembayaran="Instan QRIS">
+                                <span class="lingkaran-radio"></span>
+                                <span>Instan QRIS</span>
+                            </div>
+                            <div class="detail-sub-pembayaran" id="sub-qris" style="display:none;">
+                                <p class="label-sub-pembayaran">Scan QRIS untuk Pembayaran Instan:</p>
+                                <div class="kotak-qris-bayar">
+                                    <p style="font-size:11px; font-weight:bold; margin-bottom:6px;">FS HAMPERS INDONESIA</p>
+                                    <svg width="120" height="120" viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" style="margin: 4px auto; display: block;">
+                                        <rect width="120" height="120" fill="#ffffff"/>
+                                        <rect x="8" y="8" width="32" height="32" fill="none" stroke="#261d18" stroke-width="5"/>
+                                        <rect x="16" y="16" width="16" height="16" fill="#261d18"/>
+                                        <rect x="80" y="8" width="32" height="32" fill="none" stroke="#261d18" stroke-width="5"/>
+                                        <rect x="88" y="16" width="16" height="16" fill="#261d18"/>
+                                        <rect x="8" y="80" width="32" height="32" fill="none" stroke="#261d18" stroke-width="5"/>
+                                        <rect x="16" y="88" width="16" height="16" fill="#261d18"/>
+                                        <rect x="48" y="10" width="8" height="8" fill="#261d18"/>
+                                        <rect x="62" y="16" width="10" height="10" fill="#261d18"/>
+                                        <rect x="48" y="30" width="12" height="8" fill="#261d18"/>
+                                        <rect x="12" y="48" width="14" height="8" fill="#261d18"/>
+                                        <rect x="34" y="52" width="10" height="14" fill="#261d18"/>
+                                        <rect x="52" y="48" width="16" height="16" fill="#cf9687"/>
+                                        <rect x="76" y="48" width="12" height="10" fill="#261d18"/>
+                                        <rect x="96" y="52" width="14" height="12" fill="#261d18"/>
+                                        <rect x="48" y="74" width="10" height="12" fill="#261d18"/>
+                                        <rect x="66" y="72" width="14" height="8" fill="#261d18"/>
+                                        <rect x="88" y="76" width="22" height="10" fill="#261d18"/>
+                                        <rect x="50" y="94" width="16" height="16" fill="#261d18"/>
+                                        <rect x="74" y="92" width="12" height="18" fill="#261d18"/>
+                                        <rect x="94" y="96" width="16" height="14" fill="#261d18"/>
+                                    </svg>
+                                    <p style="font-size:10px; color:#7a7069; margin-top:6px;">Mendukung GoPay, OVO, DANA, ShopeePay, &amp; Mobile Banking</p>
+                                </div>
+                            </div>
+
+                            <div class="opsi-pembayaran" data-pembayaran="E-wallet">
+                                <span class="lingkaran-radio"></span>
+                                <span>E-wallet</span>
+                            </div>
+                            <div class="detail-sub-pembayaran" id="sub-ewallet" style="display:none;">
+                                <p class="label-sub-pembayaran">Pilih Penyedia E-Wallet:</p>
+                                <div class="grid-pilihan-bank">
+                                    <div class="kartu-bank aktif" data-ewallet="GoPay">GoPay</div>
+                                    <div class="kartu-bank" data-ewallet="OVO">OVO</div>
+                                    <div class="kartu-bank" data-ewallet="DANA">DANA</div>
+                                    <div class="kartu-bank" data-ewallet="ShopeePay">ShopeePay</div>
+                                </div>
+                                <p class="label-form" style="margin-top:8px;">Nomor HP Terdaftar (<span id="nama-ewallet-terpilih">GoPay</span>):</p>
+                                <input type="text" id="nomor-ewallet" class="input-teks" placeholder="Contoh: 081234567890">
+                            </div>
+
+                            <div class="opsi-pembayaran" data-pembayaran="Cash on Delivery" style="margin-bottom:0;">
+                                <span class="lingkaran-radio"></span>
+                                <span>Cash on Delivery</span>
+                            </div>
+                            <div class="detail-sub-pembayaran" id="sub-cod" style="display:none; margin-top:10px; margin-bottom:0;">
+                                <p style="font-size:11.5px; color:#5c524b;" id="teks-keterangan-cod">
+                                    Siapkan uang tunai sesuai total tagihan saat kurir tiba di alamat tujuan Anda.
+                                </p>
+                            </div>
+                        </div>
+
+                        <button type="button" class="tombol-konfirmasi-pembayaran" id="tombol-konfirmasi-pembayaran">
+                            <b>Konfirmasi Pembayaran</b>
+                        </button>
+
+                        <div class="kartu-hasil-pembayaran" id="kartu-hasil-pembayaran">
+                            <span class="badge-lunas">&#10003; Pembayaran Berhasil Dikonfirmasi</span>
+
+                            <div id="area-qr-ambil-toko">
+                                <h3 class="judul-qr-pickup">Kode QR Pengambilan di Toko</h3>
+                                <p class="subjudul-qr-pickup">
+                                    Tunjukkan dan scan kode QR di bawah ini kepada staf kasir saat mengambil hampers di toko.
+                                </p>
+
+                                <div class="bingkai-qr-pickup">
+                                    <svg width="165" height="165" viewBox="0 0 165 165" xmlns="http://www.w3.org/2000/svg" style="display:block;">
+                                        <rect width="165" height="165" fill="#ffffff"/>
+                                        <rect x="10" y="10" width="42" height="42" fill="none" stroke="#261d18" stroke-width="6"/>
+                                        <rect x="21" y="21" width="20" height="20" fill="#261d18"/>
+                                        <rect x="113" y="10" width="42" height="42" fill="none" stroke="#261d18" stroke-width="6"/>
+                                        <rect x="124" y="21" width="20" height="20" fill="#261d18"/>
+                                        <rect x="10" y="113" width="42" height="42" fill="none" stroke="#261d18" stroke-width="6"/>
+                                        <rect x="21" y="124" width="20" height="20" fill="#261d18"/>
+
+                                        <rect x="62" y="10" width="9" height="9" fill="#261d18"/>
+                                        <rect x="80" y="10" width="9" height="18" fill="#261d18"/>
+                                        <rect x="98" y="19" width="9" height="9" fill="#261d18"/>
+                                        <rect x="62" y="28" width="9" height="18" fill="#261d18"/>
+                                        <rect x="89" y="37" width="18" height="9" fill="#261d18"/>
+
+                                        <rect x="10" y="62" width="18" height="9" fill="#261d18"/>
+                                        <rect x="37" y="62" width="9" height="18" fill="#261d18"/>
+                                        <rect x="19" y="80" width="9" height="9" fill="#261d18"/>
+                                        <rect x="10" y="95" width="27" height="9" fill="#261d18"/>
+
+                                        <rect x="64" y="64" width="37" height="37" rx="6" fill="#cf9687"/>
+                                        <text x="82.5" y="87" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#ffffff" text-anchor="middle">FS</text>
+
+                                        <rect x="113" y="62" width="9" height="18" fill="#261d18"/>
+                                        <rect x="131" y="62" width="24" height="9" fill="#261d18"/>
+                                        <rect x="122" y="80" width="18" height="9" fill="#261d18"/>
+                                        <rect x="146" y="80" width="9" height="24" fill="#261d18"/>
+
+                                        <rect x="62" y="113" width="18" height="9" fill="#261d18"/>
+                                        <rect x="89" y="113" width="9" height="18" fill="#261d18"/>
+                                        <rect x="107" y="113" width="24" height="9" fill="#261d18"/>
+                                        <rect x="62" y="131" width="9" height="24" fill="#261d18"/>
+                                        <rect x="80" y="140" width="18" height="15" fill="#261d18"/>
+                                        <rect x="107" y="131" width="15" height="9" fill="#261d18"/>
+                                        <rect x="131" y="131" width="24" height="24" fill="#261d18"/>
+                                    </svg>
+                                </div>
+
+                                <div class="kode-booking-teks" id="kode-booking-pickup">
+                                    ID Pengambilan: FSH-PKP-202688
+                                </div>
+                            </div>
+
+                            <div class="rincian-pickup-box" id="rincian-konfirmasi-akhir">
+                            </div>
+
+                            <a href="ckberhasil.html" class="tombol-selesai-link">
+                                Pesanan Selesai dan Simpan Bukti &rarr;
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="wadah">
+            <div class="grid-footer">
+                <div>
+                    <div class="logo-footer">
+                        <span class="ikon-logo">FS</span>
+                        <b>FS Hampers</b>
+                    </div>
+                    <p class="deskripsi-footer">
+                        Kurasi kebahagiaan untuk momen paling berharga dalam hidup Anda.
+                        Custom hampers premium dengan sentuhan personal khas Indonesia.
+                    </p>
+                    <div class="sosmed-footer">
+                        <a href="#" title="Instagram">IG</a>
+                        <a href="#" title="Facebook">FB</a>
+                        <a href="#" title="YouTube">YT</a>
+                    </div>
+                </div>
+
+                <div class="kolom-footer">
+                    <h4>Navigasi</h4>
+                    <ul>
+                        <li><a href="index.html">Katalog Utama</a></li>
+                        <li><a href="customizer_wadah.html">Customizer 3D</a></li>
+                        <li><a href="#">Lacak Pesanan</a></li>
+                        <li><a href="#">Kebijakan Pengembalian</a></li>
+                    </ul>
+                </div>
+
+                <div class="kolom-footer">
+                    <h4>Momen Spesial</h4>
+                    <ul>
+                        <li><a href="#">Kado Ulang Tahun</a></li>
+                        <li><a href="#">Hampers Kelulusan</a></li>
+                        <li><a href="#">Hadiah Anniversary</a></li>
+                        <li><a href="#">Paket Valentine</a></li>
+                    </ul>
+                </div>
+
+                <div class="kolom-footer">
+                    <h4>Hubungi Kami</h4>
+                    <ul>
+                        <li>WhatsApp: +62 812-3456-789</li>
+                        <li>Email: hello@fshampers.co.id</li>
+                        <li>Alamat: Kasin, Malang</li>
+                        <li><a href="#">Bantuan / FAQ</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <hr class="garis-footer">
+
+            <div class="bawah-footer">
+                <p>&copy; 2026 FS Hampers Indonesia. Hak Cipta Dilindungi.</p>
+                <p>Dibuat dengan penuh cinta di Malang</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/checkout.js"></script>
+    <script src="js/auth.js"></script>
+
+</body>
+</html>

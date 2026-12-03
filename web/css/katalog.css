@@ -1,0 +1,713 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #faf8f5;
+    color: #261d18;
+    line-height: 1.6;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    background-color: #e6dfd5;
+}
+
+.wadah {
+    max-width: 1120px;
+    margin: 0 auto;
+}
+
+header {
+    background-color: #ffffff;
+    padding: 16px 60px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    color: #261d18;
+    font-family: Georgia, serif;
+    font-size: 18px;
+}
+
+.ikon-logo {
+    display: inline-block;
+    width: 28px;
+    height: 28px;
+    line-height: 28px;
+    text-align: center;
+    background-color: #cf9687;
+    color: #ffffff;
+    border-radius: 50%;
+    font-family: Arial, sans-serif;
+    font-size: 11px;
+    margin-right: 10px;
+}
+
+.ikon-logo img {
+    display: flex;
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+}
+
+nav ul li {
+    margin: 0 18px;
+    text-align: center;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #7a7069;
+    font-size: 13px;
+    transition: 0.3s;
+}
+
+nav ul li a:hover {
+    color: #cf9687;
+}
+
+nav ul li a.aktif {
+    color: #cf9687;
+    font-weight: bold;
+    text-decoration: underline;
+}
+
+.menu-kanan {
+    display: flex;
+    align-items: center;
+}
+
+.ikon-keranjang {
+    text-decoration: none;
+    color: #261d18;
+    font-size: 16px;
+    margin-right: 18px;
+}
+
+.ikon-keranjang img {
+    display: flex;
+    text-decoration: none;
+    margin-right: 18px;
+    background-color: transparent;
+}
+
+.tombol-masuk {
+    background-color: #261d18;
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 12px;
+    padding: 9px 18px;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+.tombol-masuk:hover {
+    background-color: #42342c;
+}
+
+.banner-katalog {
+    background-color: #efeae2;
+    padding: 65px 60px;
+}
+
+.grid-banner {
+    display: grid;
+    grid-template-columns: 1.05fr 1fr;
+    gap: 45px;
+    align-items: center;
+}
+
+.label-kecil {
+    color: #cf9687;
+    font-size: 11px;
+    margin-bottom: 14px;
+}
+
+.teks-banner h1 {
+    font-family: Georgia, serif;
+    font-size: 42px;
+    line-height: 1.2;
+    color: #261d18;
+    margin-bottom: 18px;
+}
+
+.teks-banner p {
+    font-size: 14px;
+    color: #6e655f;
+    margin-bottom: 24px;
+    max-width: 480px;
+}
+
+.grup-tombol-banner {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 22px;
+}
+
+.tombol-utama {
+    display: inline-block;
+    background-color: #cf9687;
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 13px;
+    padding: 12px 26px;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+.tombol-utama:hover {
+    background-color: #bc8171;
+}
+
+.tombol-kedua {
+    display: inline-block;
+    background-color: #ffffff;
+    color: #261d18;
+    text-decoration: none;
+    font-size: 13px;
+    padding: 12px 26px;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+.tombol-kedua:hover {
+    background-color: #f4f0ea;
+}
+
+.menu-kategori {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.tombol-kategori {
+    display: inline-block;
+    background-color: #faf8f5;
+    color: #6e655f;
+    text-decoration: none;
+    font-size: 11px;
+    padding: 6px 14px;
+    border: 1px solid #e6dfd5;
+    border-radius: 20px;
+    transition: 0.3s;
+}
+
+.tombol-kategori:hover {
+    background-color: #cf9687;
+    color: #ffffff;
+    border-color: #cf9687;
+}
+
+.foto-banner {
+    width: 100%;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+.bagian-cari {
+    background-color: #faf8f5;
+    padding: 36px 60px 0 60px;
+}
+
+.kotak-cari {
+    background-color: #ffffff;
+    border: 1px solid #f0ece6;
+    border-radius: 12px;
+    padding: 20px 24px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.04);
+}
+
+.form-cari {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.input-cari {
+    padding: 11px 14px;
+    border: 1px solid #f0ece6;
+    border-radius: 6px;
+    font-family: Arial, sans-serif;
+    font-size: 13px;
+    flex: 1;
+    min-width: 240px;
+    background-color: #faf8f5;
+    color: #261d18;
+}
+
+.select-cari {
+    padding: 11px 14px;
+    border: 1px solid #f0ece6;
+    border-radius: 6px;
+    font-family: Arial, sans-serif;
+    font-size: 13px;
+    min-width: 210px;
+    background-color: #faf8f5;
+    color: #261d18;
+}
+
+.tombol-cari {
+    background-color: #cf9687;
+    color: #ffffff;
+    border: none;
+    padding: 12px 24px;
+    border-radius: 6px;
+    font-family: Arial, sans-serif;
+    font-size: 13px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.tombol-cari:hover {
+    background-color: #bc8171;
+}
+
+.tombol-reset {
+    background-color: #efeae2;
+    color: #261d18;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 6px;
+    font-family: Arial, sans-serif;
+    font-size: 13px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.tombol-reset:hover {
+    background-color: #e4ddd3;
+}
+
+.section-putih {
+    background-color: #faf8f5;
+    padding: 70px 60px;
+}
+
+.section-krem {
+    background-color: #efeae2;
+    padding: 70px 60px;
+}
+
+.judul-section {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.judul-section h2 {
+    font-family: Georgia, serif;
+    font-size: 30px;
+    color: #261d18;
+    margin-bottom: 8px;
+}
+
+.judul-section p {
+    font-size: 13px;
+    color: #6e655f;
+}
+
+.grid-3-kolom {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.kartu-produk {
+    background-color: #ffffff;
+    border: 1px solid #f0ece6;
+    border-radius: 12px;
+    padding: 16px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.04);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    transition: 0.3s;
+}
+
+.kartu-produk:hover {
+    transform: translateY(-5px);
+}
+
+.foto-produk {
+    width: 100%;
+    border-radius: 8px;
+    margin-bottom: 14px;
+}
+
+.label-wadah {
+    display: inline-block;
+    background-color: #f9ebe7;
+    color: #cf9687;
+    font-size: 11px;
+    padding: 3px 10px;
+    border-radius: 12px;
+    margin-bottom: 8px;
+}
+
+.kartu-produk h3 {
+    font-family: Georgia, serif;
+    font-size: 16px;
+    color: #261d18;
+    margin-bottom: 8px;
+}
+
+.deskripsi-produk {
+    font-size: 12px;
+    color: #6e655f;
+    margin-bottom: 12px;
+}
+
+.daftar-isi {
+    padding-left: 18px;
+    font-size: 12px;
+    color: #6e655f;
+    margin-bottom: 14px;
+}
+
+.daftar-isi li {
+    margin-bottom: 4px;
+}
+
+.garis-kartu {
+    border: none;
+    height: 1px;
+    background-color: #f0ece6;
+    margin-bottom: 14px;
+}
+
+.bawah-kartu {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.label-mulai {
+    font-size: 11px;
+    color: #8c827b;
+}
+
+.harga-produk {
+    font-family: Georgia, serif;
+    font-size: 16px;
+    color: #261d18;
+}
+
+.tombol-pilih {
+    display: inline-block;
+    background-color: #cf9687;
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 12px;
+    padding: 9px 18px;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+.tombol-pilih:hover {
+    background-color: #bc8171;
+}
+
+.wadah-tabel {
+    background-color: #ffffff;
+    border: 1px solid #f0ece6;
+    padding: 28px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.04);
+}
+
+.tabel-harga {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13px;
+    color: #261d18;
+}
+
+.tabel-harga caption {
+    font-family: Georgia, serif;
+    font-size: 16px;
+    margin-bottom: 16px;
+    color: #261d18;
+}
+
+.tabel-harga th {
+    background-color: #261d18;
+    color: #ffffff;
+    padding: 13px 14px;
+    text-align: center;
+    font-size: 12px;
+}
+
+.tabel-harga td {
+    padding: 12px 14px;
+    text-align: center;
+    border-bottom: 1px solid #f0ece6;
+    color: #6e655f;
+}
+
+.tabel-harga th.kolom-kiri,
+.tabel-harga td.kolom-kiri {
+    text-align: left;
+    color: #261d18;
+}
+
+.baris-genap {
+    background-color: #faf8f5;
+}
+
+.teks-harga-tabel {
+    color: #cf9687;
+}
+
+.grid-request {
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    gap: 32px;
+    align-items: center;
+}
+
+.kartu-info-request {
+    background-color: #efeae2;
+    border: 1px solid #e6dfd5;
+    border-radius: 12px;
+    padding: 28px;
+}
+
+.foto-info-request {
+    width: 100%;
+    border-radius: 8px;
+    margin-bottom: 18px;
+}
+
+.kartu-info-request h3 {
+    font-family: Georgia, serif;
+    font-size: 20px;
+    color: #261d18;
+    margin-bottom: 10px;
+}
+
+.kartu-info-request p {
+    font-size: 13px;
+    color: #6e655f;
+    margin-bottom: 14px;
+}
+
+.daftar-keunggulan {
+    padding-left: 18px;
+    font-size: 12px;
+    color: #261d18;
+}
+
+.daftar-keunggulan li {
+    margin-bottom: 6px;
+}
+
+.kotak-form-request {
+    background-color: #ffffff;
+    border: 1px solid #f0ece6;
+    border-radius: 12px;
+    padding: 32px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.04);
+}
+
+.baris-form {
+    margin-bottom: 16px;
+}
+
+.label-input {
+    font-size: 12px;
+    color: #261d18;
+    margin-bottom: 6px;
+}
+
+.kolom-input {
+    width: 100%;
+    padding: 11px 14px;
+    border: 1px solid #f0ece6;
+    border-radius: 6px;
+    font-family: Arial, sans-serif;
+    font-size: 13px;
+    background-color: #faf8f5;
+    color: #261d18;
+}
+
+.grup-radio {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+    padding-top: 4px;
+}
+
+.pilihan-radio {
+    font-size: 13px;
+    color: #6e655f;
+}
+
+.baris-tombol-form {
+    display: flex;
+    gap: 12px;
+    margin-top: 6px;
+}
+
+footer {
+    background-color: #1f1916;
+    color: #d6cfc9;
+    padding: 55px 60px 30px 60px;
+}
+
+.grid-footer {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 1.3fr;
+    gap: 35px;
+    margin-bottom: 40px;
+}
+
+.logo-footer {
+    display: flex;
+    align-items: center;
+    color: #ffffff;
+    font-family: Georgia, serif;
+    font-size: 18px;
+    margin-bottom: 14px;
+}
+
+.deskripsi-footer {
+    font-size: 12px;
+    color: #9c928b;
+    max-width: 280px;
+    margin-bottom: 20px;
+}
+
+.sosmed-footer a {
+    display: inline-block;
+    width: 28px;
+    height: 28px;
+    line-height: 28px;
+    text-align: center;
+    background-color: #2e2622;
+    color: #d6cfc9;
+    text-decoration: none;
+    border-radius: 50%;
+    font-size: 11px;
+    margin-right: 8px;
+    transition: 0.3s;
+}
+
+.sosmed-footer a:hover {
+    background-color: #cf9687;
+    color: #ffffff;
+}
+
+.kolom-footer h4 {
+    font-family: Georgia, serif;
+    font-size: 14px;
+    color: #ffffff;
+    margin-bottom: 14px;
+}
+
+.kolom-footer ul {
+    list-style: none;
+}
+
+.kolom-footer ul li {
+    margin-bottom: 8px;
+    font-size: 12px;
+    color: #9c928b;
+}
+
+.kolom-footer ul li a {
+    text-decoration: none;
+    color: #9c928b;
+    transition: 0.3s;
+}
+
+.kolom-footer ul li a:hover {
+    color: #ffffff;
+}
+
+.garis-footer {
+    border: none;
+    height: 1px;
+    background-color: #332a25;
+    margin-bottom: 20px;
+}
+
+.bawah-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 11px;
+    color: #857b74;
+}
+
+@media only screen and (max-width: 768px) {
+    header {
+        flex-direction: column;
+        padding: 15px 20px;
+    }
+
+    nav ul {
+        margin: 12px 0;
+    }
+
+    .banner-katalog,
+    .section-putih,
+    .section-krem,
+    footer {
+        padding: 40px 20px;
+    }
+
+    .bagian-cari {
+        padding: 24px 20px 0 20px;
+    }
+
+    .teks-banner h1 {
+        font-size: 30px;
+    }
+
+    .judul-section h2 {
+        font-size: 24px;
+    }
+
+    .grid-banner,
+    .grid-3-kolom,
+    .grid-request,
+    .grid-footer {
+        grid-template-columns: 1fr;
+    }
+
+    .input-cari,
+    .select-cari {
+        width: 100%;
+    }
+
+    .wadah-tabel {
+        padding: 16px;
+    }
+
+    .bawah-footer {
+        flex-direction: column;
+        text-align: center;
+    }
+}
