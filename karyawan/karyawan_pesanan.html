@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pesanan Masuk - Admin FS Hampers</title>
+    <link rel="stylesheet" href="css/karyawan_pesanan.css">
+</head>
+<body>
+
+    <div class="layout-utama">
+        <div class="sidebar">
+            <div>
+                <a href="karyawan_dashboard.html" class="logo-sidebar">
+                    <span class="ikon-logo">FS</span>
+                    <b>FS Hampers</b>
+                </a>
+
+                <div class="menu-sidebar">
+                    <ul>
+                        <li><a href="karyawan_dashboard.html"><span class="ikon-menu"><img src="../bahan/gauge.png" alt="Dashboard"></span> Dashboard</a></li>
+                        <li><a href="karyawan_produk.html"><span class="ikon-menu"><img src="../bahan/kotak.png" alt="Produk & Stok"></span> Produk &amp; Stok</a></li>
+                        <li><a href="karyawan_pesanan.html" class="aktif"><span class="ikon-menu"><img src="../bahan/kjad.png" alt="Pesanan Masuk"></span> Pesanan Masuk</a></li>
+                        <li><a href="karyawan_scanner.html"><span class="ikon-menu"><img src="../bahan/qrsc.png" alt="Scanner QR"></span> Scanner QR</a></li>
+                        <li><a href="karyawan_laporan.html"><span class="ikon-menu"><img src="../bahan/chart.png" alt="Laporan Penjualan"></span> Laporan Penjualan</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="profil-sidebar">
+                <div class="foto-admin"></div>
+                <div>
+                    <p class="nama-admin"><b>admin</b></p>
+                    <a href="index.html" class="peran-admin">Admin</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="konten-utama">
+            <div class="header-atas">
+                <h1 class="judul-halaman">Pesanan Masuk</h1>
+
+                <div class="kanan-header">
+                    <div class="kotak-cari">
+                        <span class="ikon-cari">&#128269;</span>
+                        <input type="text" placeholder="Cari nomor pesanan, nama pelanggan..." class="input-cari">
+                    </div>
+                    <a href="karyawan_pesanan.html" class="tombol-lonceng">&#128276;</a>
+                    <span class="teks-user-atas"><b>admin</b></span>
+                </div>
+            </div>
+
+            <div class="grid-kpi-3">
+                <div class="kartu">
+                    <p class="label-kpi">Butuh Konfirmasi</p>
+                    <p class="angka-kpi">14 Pesanan</p>
+                </div>
+
+                <div class="kartu">
+                    <p class="label-kpi">Sedang Diproses</p>
+                    <p class="angka-kpi angka-biru">28 Pesanan</p>
+                </div>
+
+                <div class="kartu">
+                    <p class="label-kpi">Siap Kirim / Ambil</p>
+                    <p class="angka-kpi angka-hijau">8 Pesanan</p>
+                </div>
+            </div>
+
+            <div class="grid-pesanan">
+                <div class="kartu">
+                    <h2 class="judul-kartu">Daftar Antrean</h2>
+
+                    <table class="tabel-antrean" cellspacing="0">
+                        <tr>
+                            <th>No. Pesanan</th>
+                            <th>Nama Pelanggan</th>
+                            <th>Nominal</th>
+                            <th>Pengiriman</th>
+                            <th>Status</th>
+                        </tr>
+                        <tr>
+                            <td><b>#FSH-8823</b></td>
+                            <td>Rania Salsabila</td>
+                            <td><b>Rp 385.000</b></td>
+                            <td class="teks-kirim">Ambil Sendiri</td>
+                            <td><span class="badge-diterima"><b>Diterima</b></span></td>
+                        </tr>
+                        <tr>
+                            <td><b>#FSH-8822</b></td>
+                            <td>Gading Ramadhan</td>
+                            <td><b>Rp 650.000</b></td>
+                            <td class="teks-kirim">Kurir Toko</td>
+                            <td><span class="badge-diproses"><b>Diproses</b></span></td>
+                        </tr>
+                        <tr>
+                            <td><b>#FSH-8821</b></td>
+                            <td>Syifa Amalia</td>
+                            <td><b>Rp 450.000</b></td>
+                            <td class="teks-kirim">Ambil Sendiri</td>
+                            <td><span class="badge-siap"><b>Siap Ambil</b></span></td>
+                        </tr>
+                        <tr>
+                            <td><b>#FSH-8820</b></td>
+                            <td>Hendry Prasetyo</td>
+                            <td><b>Rp 520.000</b></td>
+                            <td class="teks-kirim">Kurir Toko</td>
+                            <td><span class="badge-dikirim"><b>Dikirim</b></span></td>
+                        </tr>
+                    </table>
+                </div>
+
+                <div class="kartu">
+                    <div class="header-detail">
+                        <div>
+                            <p class="label-diupdate">SEDANG DIUPDATE</p>
+                            <h2 class="judul-detail">Detail #FSH-8823</h2>
+                        </div>
+                        <span class="badge-konfirmasi"><b>Butuh Konfirmasi</b></span>
+                    </div>
+
+                    <hr class="garis-pemisah">
+
+                    <p class="label-detail">Nama Penerima</p>
+                    <p class="nilai-detail"><b>Rania Salsabila</b></p>
+
+                    <p class="label-detail">Alamat Pengiriman</p>
+                    <p class="alamat-detail">
+                        Jl. Dieng No. 128, Sukun, Kota Malang, Jawa Timur 65146 (Gedung Putih pagar hitam)
+                    </p>
+
+                    <p class="label-detail">Item Pesanan</p>
+                    <div class="baris-item-detail">
+                        <span><b>1x Premium Rose Bouquet Box</b></span>
+                        <span><b>Rp 385.000</b></span>
+                    </div>
+
+                    <hr class="garis-pemisah">
+
+                    <div class="baris-biaya">
+                        <span class="teks-kirim">Subtotal Produk</span>
+                        <span>Rp 385.000</span>
+                    </div>
+
+                    <div class="baris-biaya">
+                        <span class="teks-kirim">Ongkos Kirim</span>
+                        <span>Rp 25.000</span>
+                    </div>
+
+                    <div class="baris-biaya" style="margin-top: 6px;">
+                        <span><b>Total Pembayaran</b></span>
+                        <span class="total-pembayaran"><b>Rp 410.000</b></span>
+                    </div>
+
+                    <a href="#" class="tombol-konfirmasi"><b>Konfirmasi &amp; Proses Pesanan</b></a>
+                    <a href="#" class="tombol-tolak"><b>Tolak / Hubungi Pelanggan</b></a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>

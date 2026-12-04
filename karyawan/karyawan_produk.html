@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Produk &amp; Stok - Admin FS Hampers</title>
+    <link rel="stylesheet" href="css/karyawan_produk.css">
+</head>
+<body>
+
+    <div class="layout-utama">
+        <div class="sidebar">
+            <div>
+                <a href="karyawan_dashboard.html" class="logo-sidebar">
+                    <span class="ikon-logo">FS</span>
+                    <b>FS Hampers</b>
+                </a>
+
+                <div class="menu-sidebar">
+                    <ul>
+                        <li><a href="karyawan_dashboard.html"><span class="ikon-menu"><img src="../bahan/gauge.png" alt="Dashboard"></span> Dashboard</a></li>
+                        <li><a href="karyawan_produk.html" class="aktif"><span class="ikon-menu"><img src="../bahan/kotak.png" alt="Produk & Stok"></span> Produk &amp; Stok</a></li>
+                        <li><a href="karyawan_pesanan.html"><span class="ikon-menu"><img src="../bahan/kjad.png" alt="Pesanan Masuk"></span> Pesanan Masuk</a></li>
+                        <li><a href="karyawan_scanner.html"><span class="ikon-menu"><img src="../bahan/qrsc.png" alt="Scanner QR"></span> Scanner QR</a></li>
+                        <li><a href="karyawan_laporan.html"><span class="ikon-menu"><img src="../bahan/chart.png" alt="Laporan Penjualan"></span> Laporan Penjualan</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="profil-sidebar">
+                <div class="foto-admin"></div>
+                <div>
+                    <p class="nama-admin"><b>admin</b></p>
+                    <a href="index.html" class="peran-admin">Admin</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="konten-utama">
+            <div class="header-atas">
+                <h1 class="judul-halaman">Produk &amp; Stok</h1>
+
+                <div class="kanan-header">
+                    <div class="kotak-cari">
+                        <span class="ikon-cari">&#128269;</span>
+                        <input type="text" placeholder="Cari nama produk, kategori, SKU..." class="input-cari">
+                    </div>
+                    <a href="karyawan_pesanan.html" class="tombol-lonceng">&#128276;</a>
+                    <span class="teks-user-atas"><b>admin</b></span>
+                </div>
+            </div>
+
+            <div class="baris-kategori">
+                <div class="grup-tab">
+                    <a href="#" class="tab-kategori aktif"><b>Semua Produk</b> <span class="jumlah-tab"><b>48</b></span></a>
+                    <a href="#" class="tab-kategori">Keranjang Anyam <span class="jumlah-tab"><b>18</b></span></a>
+                    <a href="#" class="tab-kategori">Premium Box <span class="jumlah-tab"><b>15</b></span></a>
+                    <a href="#" class="tab-kategori">Kertas Buket <span class="jumlah-tab"><b>4</b></span></a>
+                </div>
+
+                <a href="#" class="tombol-tambah"><b>Tambah Produk Baru</b></a>
+            </div>
+
+            <div class="kartu">
+                <table class="tabel-produk" cellspacing="0">
+                    <tr>
+                        <th>SKU ID</th>
+                        <th>Nama Produk</th>
+                        <th>Kategori</th>
+                        <th>Harga Satuan</th>
+                        <th>Sisa Stok</th>
+                        <th>Status</th>
+                        <th>Aksi</th>
+                    </tr>
+                    <tr>
+                        <td><b>PROD-001</b></td>
+                        <td>Keranjanag anyam</td>
+                        <td class="teks-kategori">Wadah</td>
+                        <td><b>Rp 385.000</b></td>
+                        <td><b>12 pcs</b></td>
+                        <td><span class="status-aman"><b>Aman</b></span></td>
+                        <td><a href="#" class="tombol-edit"><b>Edit</b></a></td>
+                    </tr>
+                    <tr>
+                        <td><b>PROD-002</b></td>
+                        <td>Premium Box</td>
+                        <td class="teks-kategori">Wadah</td>
+                        <td><b>Rp 650.000</b></td>
+                        <td><b class="stok-rendah">3 pcs</b></td>
+                        <td><span class="status-menipis"><b>Stok Menipis</b></span></td>
+                        <td><a href="#" class="tombol-edit"><b>Edit</b></a></td>
+                    </tr>
+                    <tr>
+                        <td><b>PROD-003</b></td>
+                        <td>Kertas Buket</td>
+                        <td class="teks-kategori">Wadah</td>
+                        <td><b>Rp 450.000</b></td>
+                        <td><b>15 pcs</b></td>
+                        <td><span class="status-aman"><b>Aman</b></span></td>
+                        <td><a href="#" class="tombol-edit"><b>Edit</b></a></td>
+                    </tr>
+                    <tr>
+                        <td><b>PROD-004</b></td>
+                        <td>Paket Tea Time &amp; Bakery</td>
+                        <td class="teks-kategori">Isi Hampers</td>
+                        <td><b>Rp 320.000</b></td>
+                        <td><b class="stok-rendah">2 pcs</b></td>
+                        <td><span class="status-menipis"><b>Stok Menipis</b></span></td>
+                        <td><a href="#" class="tombol-edit"><b>Edit</b></a></td>
+                    </tr>
+                    <tr>
+                        <td><b>PROD-005</b></td>
+                        <td>Paket Nusantara Delight</td>
+                        <td class="teks-kategori">Isi Hampers</td>
+                        <td><b>Rp 125.000</b></td>
+                        <td><b class="stok-rendah">0 pcs</b></td>
+                        <td><span class="status-habis"><b>Habis</b></span></td>
+                        <td><a href="#" class="tombol-edit"><b>Edit</b><b>hapus</b></a></td>
+                    </tr>
+                    <tr>
+                        <td><b>PROD-006</b></td>
+                        <td>Paket Healty &amp; Artisan Snack</td>
+                        <td class="teks-kategori">Isi Hampers</td>
+                        <td><b>Rp 125.000</b></td>
+                        <td><b class="stok-rendah">0 pcs</b></td>
+                        <td><span class="status-habis"><b>Habis</b></span></td>
+                        <td><a href="#" class="tombol-edit"><b>Edit</b></a><b>hapus</b></td>
+                    </tr>
+                    <tr>
+                        <td><b>PROD-007</b></td>
+                        <td>Paket Healty &amp; Artisan Snack</td>
+                        <td class="teks-kategori">Isi Hampers</td>
+                        <td><b>Rp 125.000</b></td>
+                        <td><b class="stok-rendah">0 pcs</b></td>
+                        <td><span class="status-habis"><b>Habis</b></span></td>
+                        <td><a href="#" class="tombol-edit"><b>Edit</b></a>
+                        <a href="#" class="tombol-edit"><b>hapus</b></a></td>
+                       
+                    </tr>
+                </table>
+
+                <p class="catatan-bawah-tabel">Menampilkan 5 dari 48 produk</p>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>

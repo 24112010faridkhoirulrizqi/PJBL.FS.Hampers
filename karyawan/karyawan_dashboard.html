@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard Admin - FS Hampers</title>
+    <link rel="stylesheet" href="css/karyawan_dashboard.css">
+</head>
+<body>
+
+    <div class="layout-utama">
+        <div class="sidebar">
+            <div>
+                <a href="karyawan_dashboard.html" class="logo-sidebar">
+                    <span class="ikon-logo">FS</span>
+                    <b>FS Hampers</b>
+                </a>
+
+                <div class="menu-sidebar">
+                    <ul>
+                        <li><a href="karyawan_dashboard.html" class="aktif"><span class="ikon-menu"><img src="../bahan/gauge.png" alt="Dashboard"></span> Dashboard</a></li>
+                        <li><a href="karyawan_produk.html"><span class="ikon-menu"><img src="../bahan/kotak.png" alt="Produk & Stok"></span> Produk &amp; Stok</a></li>
+                        <li><a href="karyawan_pesanan.html"><span class="ikon-menu"><img src="../bahan/kjad.png" alt="Pesanan Masuk"></span> Pesanan Masuk</a></li>
+                        <li><a href="karyawan_scanner.html"><span class="ikon-menu"><img src="../bahan/qrsc.png" alt="Scanner QR"></span> Scanner QR</a></li>
+                        <li><a href="karyawan_laporan.html"><span class="ikon-menu"><img src="../bahan/chart.png" alt="Laporan Penjualan"></span> Laporan Penjualan</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="profil-sidebar">
+                <div class="foto-admin"></div>
+                <div>
+                    <p class="nama-admin"><b>karyawan</b></p>
+                    <a href="index.html" class="peran-admin">Karyawan</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="konten-utama">
+            <div class="baris-atas">
+                <div class="kotak-cari">
+                    <span class="ikon-cari"><img src="../bahan/cari.png" alt="Cari"></span>
+                    <input type="text" placeholder="Cari nomor pesanan, nama pelanggan..." class="input-cari">
+                </div>
+
+                <div class="kanan-atas">
+                    <a href="karyawan_pesanan.html" class="tombol-lonceng" title="Notifikasi"><img src="../bahan/notif.png" alt="Notifikasi"></a>
+                    <span class="teks-user-atas"><b>karyawan</b></span>
+                </div>
+            </div>
+
+            <div class="grid-kpi">
+                <div class="kartu">
+                    <div class="atas-kpi">
+                        <span class="label-kpi">Total Pesanan</span>
+                        <span class="ikon-kpi-pink">&#128717;</span>
+                    </div>
+                    <p class="angka-kpi">25</p>
+                    <p class="ket-abu">+12% dari kemarin</p>
+                </div>
+
+                <div class="kartu">
+                    <div class="atas-kpi">
+                        <span class="label-kpi">Pendapatan Hari Ini</span>
+                        <span class="ikon-kpi-krem">&#128179;</span>
+                    </div>
+                    <p class="angka-kpi">Rp 2.00.000</p>
+                    <p class="ket-abu">Target Rp 1.500.000</p>
+                </div>
+
+                <div class="kartu">
+                    <div class="atas-kpi">
+                        <span class="label-kpi">Pesanan Baru</span>
+                        <span class="ikon-kpi-biru">&#9888;</span>
+                    </div>
+                    <p class="angka-kpi">5</p>
+                    <p class="ket-abu">Butuh konfirmasi segera</p>
+                </div>
+
+                <div class="kartu">
+                    <div class="atas-kpi">
+                        <span class="label-kpi">Stok Menipis</span>
+                        <span class="ikon-kpi-oranye">&#128230;</span>
+                    </div>
+                    <p class="angka-kpi">4 Item</p>
+                    <p class="ket-abu">Bahan mawar &amp; kotak premium</p>
+                </div>
+            </div>
+
+            <div class="grid-bawah-dashboard">
+                <div class="kartu">
+                    <div class="header-kartu">
+                        <h2 class="judul-kartu">Pesanan Terbaru Masuk</h2>
+                        <a href="karyawan_pesanan.html" class="link-semua">Lihat Semua Pesanan</a>
+                    </div>
+
+                    <table class="tabel-pesanan" cellspacing="0">
+                        <tr>
+                            <th>No. Pesanan</th>
+                            <th>Pelanggan</th>
+                            <th>Total Pembayaran</th>
+                            <th>Status</th>
+                        </tr>
+                        <tr>
+                            <td><b>#FSH-8823</b></td>
+                            <td>Rania Salsabila</td>
+                            <td><b>Rp 235.000</b></td>
+                            <td><span class="badge-diterima"><b>Diterima</b></span></td>
+                        </tr>
+                        <tr>
+                            <td><b>#FSH-8822</b></td>
+                            <td>Gading Ramadhan</td>
+                            <td><b>Rp 185.000</b></td>
+                            <td><span class="badge-diproses"><b>Diproses</b></span></td>
+                        </tr>
+                        <tr>
+                            <td><b>#FSH-8821</b></td>
+                            <td>Syifa Amalia</td>
+                            <td><b>Rp 190.000</b></td>
+                            <td><span class="badge-siap"><b>Siap Ambil</b></span></td>
+                        </tr>
+                        <tr>
+                            <td><b>#FSH-8820</b></td>
+                            <td>Hendry Prasetyo</td>
+                            <td><b>Rp 240.000</b></td>
+                            <td><span class="badge-dikirim"><b>Dikirim</b></span></td>
+                        </tr>
+                    </table>
+                </div>
+
+                <div class="kolom-kanan">
+                    <div class="kartu">
+                        <h2 class="judul-kartu">Proses Pesanan Cepat</h2>
+
+                        <a href="karyawan_scanner.html" class="kotak-scan-cepat">
+                            <span class="ikon-qr-besar">&#9635;</span>
+                            <span class="teks-scan-cepat"><b>Scan QR Code Pesanan</b></span>
+                        </a>
+
+                        <p class="label-manual">Atau Input Manual No. Pesanan</p>
+                        <form action="karyawan_pesanan.html" method="get" class="baris-input-manual">
+                            <input type="text" name="no_pesanan" placeholder="FSH-XXXX" class="input-manual">
+                            <button type="submit" class="tombol-cari"><b>Cari</b></button>
+                        </form>
+                    </div>
+
+                    <div class="kartu">
+                        <h2 class="judul-kartu">Performa Penjualan Mingguan</h2>
+
+                        <div class="wadah-grafik-mini">
+                            <div>
+                                <div class="batang-mini b-sen1"></div>
+                                <p class="hari-mini">Se</p>
+                            </div>
+                            <div>
+                                <div class="batang-mini b-sen2"></div>
+                                <p class="hari-mini">Se</p>
+                            </div>
+                            <div>
+                                <div class="batang-mini b-rab"></div>
+                                <p class="hari-mini">Ra</p>
+                            </div>
+                            <div>
+                                <div class="batang-mini b-kam"></div>
+                                <p class="hari-mini">Ka</p>
+                            </div>
+                            <div>
+                                <div class="batang-mini b-jum"></div>
+                                <p class="hari-mini">Ju</p>
+                            </div>
+                            <div>
+                                <div class="batang-mini b-sab"></div>
+                                <p class="hari-mini">Sa</p>
+                            </div>
+                            <div>
+                                <div class="batang-mini b-min"></div>
+                                <p class="hari-mini">Mi</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
